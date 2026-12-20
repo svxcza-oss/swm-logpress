@@ -2,13 +2,59 @@
 
 [32K 입력 목록](chunks32k/03_labels/manifest.csv) · [단일 입력 목록](full/manifest.csv) · [Week12 후보](nezha_exception_dataset.json) · [재생성 코드](scripts/)
 
-| 주입 서비스 | 시각 UTC | Trace | 로그 | 전체 토큰 | 32K 개수 | 최대 토큰 | 후보 |
-|---|---|---:|---:|---:|---:|---:|---:|
-| [frontend](full/frontend/) | 04:18:35 | 537 | 25,972 | 812,128 | 27 | 31,014 | 42 |
-| [checkoutservice](full/checkoutservice/) | 05:01:13 | 548 | 26,988 | 837,492 | 27 | 31,680 | 27 |
-| [adservice](full/adservice/) | 07:53:33 | 499 | 24,206 | 772,385 | 25 | 31,823 | 46 |
-| 합계 | | 1,584 | 77,166 | 2,422,005 | 79 | | 115 |
+## Nezha 로그원인 케이스 (총 38건 · 완료 3 · 할것 35)
 
+### 2022-08-22
+| 주입 서비스 | 타입 | 시각 UTC | Trace | 로그 | 전체 토큰 | 32K 개수 | 최대 토큰 | 후보 | 상태 |
+|---|---|---|---:|---:|---:|---:|---:|---:|---|
+| frontend | return | 04:02:07 | | | | | | | 할것 |
+| [frontend](full/frontend/) | exception | 04:18:35 | 537 | 25,972 | 812,128 | 27 | 31,014 | 42 | 완료 |
+| [checkoutservice](full/checkoutservice/) | exception | 05:01:13 | 548 | 26,988 | 837,492 | 27 | 31,680 | 27 | 완료 |
+| checkoutservice | return | 05:09:50 | | | | | | | 할것 |
+| adservice | return | 07:44:20 | | | | | | | 할것 |
+| [adservice](full/adservice/) | exception | 07:53:33 | 499 | 24,206 | 772,385 | 25 | 31,823 | 46 | 완료 |
+
+### 2022-08-23
+| 주입 서비스 | 타입 | 시각 UTC | Trace | 로그 | 전체 토큰 | 32K 개수 | 최대 토큰 | 후보 | 상태 |
+|---|---|---|---:|---:|---:|---:|---:|---:|---|
+| frontend | return | 12:10:21 | | | | | | | 할것 |
+| frontend | exception | 12:27:23 | | | | | | | 할것 |
+| checkoutservice | exception | 13:02:09 | | | | | | | 할것 |
+| checkoutservice | return | 13:10:36 | | | | | | | 할것 |
+| productcatalogservice | return | 14:47:40 | | | | | | | 할것 |
+| productcatalogservice | exception | 15:04:28 | | | | | | | 할것 |
+| adservice | return | 16:13:38 | | | | | | | 할것 |
+| adservice | exception | 16:22:53 | | | | | | | 할것 |
+
+### 2023-01-29
+| 주입 서비스 | 타입 | 시각 UTC | Trace | 로그 | 전체 토큰 | 32K 개수 | 최대 토큰 | 후보 | 상태 |
+|---|---|---|---:|---:|---:|---:|---:|---:|---|
+| ts-contacts-service | return | 08:43:04 | | | | | | | 할것 |
+| ts-contacts-service | return | 08:52:06 | | | | | | | 할것 |
+| ts-contacts-service | return | 08:58:16 | | | | | | | 할것 |
+| ts-basic-service | return | 09:03:53 | | | | | | | 할것 |
+| ts-basic-service | return | 09:12:56 | | | | | | | 할것 |
+| ts-basic-service | return | 09:21:39 | | | | | | | 할것 |
+| ts-basic-service | exception | 09:25:39 | | | | | | | 할것 |
+| ts-food-service | return | 09:30:09 | | | | | | | 할것 |
+| ts-food-service | return | 09:34:19 | | | | | | | 할것 |
+| ts-verification-code-service | return | 09:42:26 | | | | | | | 할것 |
+| ts-verification-code-service | return | 09:49:34 | | | | | | | 할것 |
+| ts-verification-code-service | return | 09:58:04 | | | | | | | 할것 |
+| ts-travel-service | exception | 10:04:34 | | | | | | | 할것 |
+| ts-travel-service | exception | 10:12:48 | | | | | | | 할것 |
+| ts-travel-service | exception | 10:20:10 | | | | | | | 할것 |
+| ts-travel2-service | exception | 10:26:20 | | | | | | | 할것 |
+| ts-travel2-service | exception | 10:45:10 | | | | | | | 할것 |
+| ts-travel2-service | exception | 10:50:16 | | | | | | | 할것 |
+| ts-route-service | exception | 10:56:45 | | | | | | | 할것 |
+| ts-route-service | exception | 11:04:05 | | | | | | | 할것 |
+| ts-route-service | exception | 11:13:56 | | | | | | | 할것 |
+| ts-price-service | exception | 11:19:59 | | | | | | | 할것 |
+| ts-price-service | exception | 11:29:03 | | | | | | | 할것 |
+| ts-price-service | exception | 11:36:06 | | | | | | | 할것 |
+
+> 1/30은 전부 metric(network·cpu) 고장이라 로그원인 0개 → 제외.
 ## 입력 선택
 
 - **32K** · [첫 입력](chunks32k/02_chunks/frontend/chunk_000.txt)과 [평가 CSV](chunks32k/03_labels/frontend/chunk_000.proxy.csv)를 예로 볼 수 있다. manifest의 input과 proxy는 chunks32k를 기준으로 해석한다. 같은 Trace가 두 파일로 나뉘지 않는다. 각 파일 안에서는 시간순이며 파일 사이의 Attention은 공유하지 않는다.
