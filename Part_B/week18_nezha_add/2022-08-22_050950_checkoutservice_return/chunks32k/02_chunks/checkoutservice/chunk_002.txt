@@ -1,0 +1,995 @@
+3.203 frontend T41 info Request started
+3.203 frontend T41 info Placing order started
+3.206 checkoutservice T41 info Start PlaceOrder user_id="baedde68-6161-4146-9a71-d14313e4db45" user_currency="JPY"
+3.206 checkoutservice T41 info Get OrderID a7e8d2a3-21d8-11ed-8759-c22143dd2699
+3.206 checkoutservice T41 info Start prepare order of user baedde68-6161-4146-9a71-d14313e4db45
+3.206 checkoutservice T41 info Query cart of user baedde68-6161-4146-9a71-d14313e4db45
+3.213 cartservice T41  GetCartAsync called with userId=baedde68-6161-4146-9a71-d14313e4db45
+3.216 checkoutservice T41 info Get user baedde68-6161-4146-9a71-d14313e4db45 cart items:<product_id:"1YMWWN1N4O" quantity:2 > items:<product_id:"9SIQT8TOJO" quantity:3 > items:<product_id:"2ZYFJ3GM2N" quantity:5 >
+3.217 checkoutservice T41 info Start query cost of products [product_id:"1YMWWN1N4O" quantity:2  product_id:"9SIQT8TOJO" quantity:3  product_id:"2ZYFJ3GM2N" quantity:5 ]
+3.222 productcatalogservice T41 info Query product with name and description 1YMWWN1N4O
+3.231 productcatalogservice T41 info Query product with name and description successfully
+3.232 checkoutservice T41 info Start convert currency from currency_code:"USD" units:124  to JPY
+3.244 checkoutservice T41 info Convert currency from currency_code:"USD" units:124  to JPY successfully
+3.247 productcatalogservice T41 info Query product with name and description 9SIQT8TOJO
+3.257 productcatalogservice T41 info Query product with name and description successfully
+3.260 checkoutservice T41 info Start convert currency from currency_code:"USD" units:789 nanos:500000000  to JPY
+3.266 checkoutservice T41 info Convert currency from currency_code:"USD" units:789 nanos:500000000  to JPY successfully
+3.268 productcatalogservice T41 info Query product with name and description 2ZYFJ3GM2N
+3.280 productcatalogservice T41 info Query product with name and description successfully
+3.281 checkoutservice T41 info Start convert currency from currency_code:"USD" units:2245  to JPY
+3.287 checkoutservice T41 info Convert currency from currency_code:"USD" units:2245  to JPY successfully
+3.287 checkoutservice T41 info Query cost of products [product_id:"1YMWWN1N4O" quantity:2  product_id:"9SIQT8TOJO" quantity:3  product_id:"2ZYFJ3GM2N" quantity:5 ] succefully
+3.287 checkoutservice T41 info Quote shipping with items [product_id:"1YMWWN1N4O" quantity:2  product_id:"9SIQT8TOJO" quantity:3  product_id:"2ZYFJ3GM2N" quantity:5 ]
+3.288 frontend T42 info Request started
+3.288 frontend T42 info Serving product page started
+3.294 shippingservice T41 info [GetQuote] received request
+3.294 shippingservice T41 info [CreateQuoteFromCount] received request
+3.294 shippingservice T41 info [QuoteByCountFloat] received request
+3.294 shippingservice T41 info [QuoteByCountFloat] completed request
+3.294 shippingservice T41 info [CreateQuoteFromFloat] received request
+3.294 shippingservice T41 info [CreateQuoteFromFloat] completed request
+3.295 shippingservice T41 info [CreateQuoteFromCount] completed request
+3.295 shippingservice T41 info [GetQuote] completed request
+3.296 checkoutservice T41 info Get shipping cost currency_code:"USD" units:37
+3.297 checkoutservice T41 info Start convert currency from currency_code:"USD" units:37  to JPY
+3.299 productcatalogservice T42 info Query product with name and description 1YMWWN1N4O
+3.302 checkoutservice T41 info Convert currency from currency_code:"USD" units:37  to JPY successfully
+3.302 checkoutservice T41 info Prepare order of user baedde68-6161-4146-9a71-d14313e4db45 successfully
+3.302 checkoutservice T41 info Start charge card
+3.309 productcatalogservice T42 info Query product with name and description successfully
+3.309 paymentservice T41 info PaymentService#Charge invoked with request {"amount":{"currency_code":"JPY","units":"1551740","nanos":291906269},"credit_card":{"credit_card_number":"4432-8015-6152-0454","credit_card_cvv":672,"credit_card_expiration_year":2039,"credit_card_expiration_month":1}}
+3.309 paymentservice T41 info Transaction processed: visa ending 0454     Amount: JPY1551740.291906269
+3.312 checkoutservice T41 error Could not charge the card: charge card error.
+3.313 frontend T41 error Failed to complete the order
+3.313 frontend T41 error Request error failed to complete the order: rpc error: code = Internal desc = failed to charge card: could not charge the card: charge card error.
+3.313 currencyservice T42 info Getting supported currencies...
+3.313 currencyservice T42 info Getting currency data
+3.313 frontend T41 info Request complete
+3.315 currencyservice T42 info Get currency data successful
+3.321 cartservice T42  GetCartAsync called with userId=f923460a-6cfd-4a9c-ad95-f378508b9dcd
+3.321 frontend T43 info Request started
+3.321 frontend T43 info Serving product page started
+3.327 currencyservice T42 info Received conversion request
+3.327 currencyservice T42 info Getting currency data
+3.327 currencyservice T42 info Handles decimal or fractional carrying
+3.327 currencyservice T42 info Handles decimal or fractional carrying
+3.327 currencyservice T42 info Conversion request successful
+3.328 currencyservice T42 info Get currency data successful
+3.329 productcatalogservice T43 info Query product with name and description LS4PSXUNUM
+3.332 frontend T44 info Request started
+3.332 frontend T44 info Serving product page started
+3.332 recommendationservice T42 INFO Query Recommendations
+3.336 productcatalogservice T42 info Start list products
+3.336 productcatalogservice T42 info Start parse catalog
+3.336 productcatalogservice T42 info Start query product catalog
+3.338 productcatalogservice T44 info Query product with name and description 66VCHSJNUP
+3.341 productcatalogservice T43 info Query product with name and description successfully
+3.347 productcatalogservice T44 info Query product with name and description successfully
+3.348 productcatalogservice T42 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.348 productcatalogservice T42 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.348 productcatalogservice T42 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.348 productcatalogservice T42 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.348 productcatalogservice T42 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.348 productcatalogservice T42 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.348 productcatalogservice T42 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.348 productcatalogservice T42 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.348 productcatalogservice T42 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.348 productcatalogservice T42 info Parse catalog successfully
+3.348 productcatalogservice T42 info List products end
+3.349 recommendationservice T42 INFO List Recommendations product_ids=['L9ECAV7KIM', 'LS4PSXUNUM', '6E92ZMYYFZ', '0PUK6V6EV0', '66VCHSJNUP']
+3.354 productcatalogservice T42 info Query product with name and description L9ECAV7KIM
+3.362 productcatalogservice T42 info Query product with name and description successfully
+3.364 productcatalogservice T42 info Query product with name and description LS4PSXUNUM
+3.374 productcatalogservice T42 info Query product with name and description successfully
+3.377 productcatalogservice T42 info Query product with name and description 6E92ZMYYFZ
+3.382 currencyservice T43 info Getting supported currencies...
+3.383 currencyservice T43 info Getting currency data
+3.383 currencyservice T43 info Get currency data successful
+3.384 currencyservice T44 info Getting supported currencies...
+3.384 currencyservice T44 info Getting currency data
+3.385 currencyservice T44 info Get currency data successful
+3.386 productcatalogservice T42 info Query product with name and description successfully
+3.386 cartservice T43  GetCartAsync called with userId=76b7c639-12b4-4952-a6af-2168a9a4eb1d
+3.388 productcatalogservice T42 info Query product with name and description 0PUK6V6EV0
+3.389 cartservice T44  GetCartAsync called with userId=45d26ddc-eb0c-45be-affb-eb0cb1d59d1f
+3.390 currencyservice T43 info Received conversion request
+3.390 currencyservice T43 info Getting currency data
+3.391 currencyservice T43 info Handles decimal or fractional carrying
+3.391 currencyservice T43 info Handles decimal or fractional carrying
+3.391 currencyservice T43 info Conversion request successful
+3.392 currencyservice T43 info Get currency data successful
+3.394 currencyservice T44 info Received conversion request
+3.394 currencyservice T44 info Getting currency data
+3.395 currencyservice T44 info Handles decimal or fractional carrying
+3.395 recommendationservice T43 INFO Query Recommendations
+3.395 currencyservice T44 info Handles decimal or fractional carrying
+3.397 currencyservice T44 info Conversion request successful
+3.397 currencyservice T44 info Get currency data successful
+3.397 productcatalogservice T42 info Query product with name and description successfully
+3.398 productcatalogservice T43 info Start list products
+3.398 productcatalogservice T43 info Start parse catalog
+3.398 productcatalogservice T43 info Start query product catalog
+3.400 recommendationservice T44 INFO Query Recommendations
+3.401 productcatalogservice T42 info Query product with name and description 66VCHSJNUP
+3.402 productcatalogservice T44 info Start list products
+3.402 productcatalogservice T44 info Start parse catalog
+3.408 productcatalogservice T43 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.408 productcatalogservice T43 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.408 productcatalogservice T43 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.408 productcatalogservice T43 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.408 productcatalogservice T43 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.408 productcatalogservice T43 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.408 productcatalogservice T43 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.408 productcatalogservice T43 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.408 productcatalogservice T43 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.408 productcatalogservice T43 info Parse catalog successfully
+3.408 productcatalogservice T44 info Start query product catalog
+3.408 productcatalogservice T43 info List products end
+3.409 productcatalogservice T42 info Query product with name and description successfully
+3.409 recommendationservice T43 INFO List Recommendations product_ids=['9SIQT8TOJO', '2ZYFJ3GM2N', 'OLJCESPC7Z', '1YMWWN1N4O', '6E92ZMYYFZ']
+3.410 frontend T42 info Choose Ad started
+3.412 adservice T42  05:09:53.411 INFO  - Received ad request (context_words=[cookware])
+3.412 frontend T45 info Request started
+3.412 frontend T45 info Serving product page started
+3.414 productcatalogservice T43 info Query product with name and description 9SIQT8TOJO
+3.416 productcatalogservice T45 info Query product with name and description 9SIQT8TOJO
+3.418 productcatalogservice T44 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.418 productcatalogservice T44 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.418 productcatalogservice T44 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.418 productcatalogservice T44 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.418 productcatalogservice T44 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.418 productcatalogservice T44 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.418 productcatalogservice T44 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.418 productcatalogservice T44 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.418 productcatalogservice T44 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.418 productcatalogservice T44 info Parse catalog successfully
+3.418 productcatalogservice T44 info List products end
+3.419 recommendationservice T44 INFO List Recommendations product_ids=['0PUK6V6EV0', '9SIQT8TOJO', 'OLJCESPC7Z', 'L9ECAV7KIM', 'LS4PSXUNUM']
+3.422 productcatalogservice T43 info Query product with name and description successfully
+3.424 productcatalogservice T45 info Query product with name and description successfully
+3.424 productcatalogservice T44 info Query product with name and description 0PUK6V6EV0
+3.429 currencyservice T45 info Getting supported currencies...
+3.429 currencyservice T45 info Getting currency data
+3.429 currencyservice T45 info Get currency data successful
+3.433 adservice T42  05:09:53.433 INFO  - Query items successfully.
+3.433 adservice T42  05:09:53.433 INFO  - Get Ads by Category start
+3.433 adservice T42  05:09:53.433 INFO  - Get Ads by Category finish
+3.434 cartservice T45  GetCartAsync called with userId=db2a5be8-a7a7-4ffa-8166-42a239c7c5a6
+3.434 frontend T42 info Choose Ad complete
+3.435 frontend T42 info Serving product page complete
+3.435 frontend T42 info Request complete
+3.438 productcatalogservice T43 info Query product with name and description 2ZYFJ3GM2N
+3.439 currencyservice T45 info Received conversion request
+3.440 currencyservice T45 info Getting currency data
+3.440 currencyservice T45 info Handles decimal or fractional carrying
+3.440 currencyservice T45 info Handles decimal or fractional carrying
+3.440 currencyservice T45 info Conversion request successful
+3.441 currencyservice T45 info Get currency data successful
+3.442 productcatalogservice T44 info Query product with name and description successfully
+3.442 productcatalogservice T43 info Query product with name and description successfully
+3.445 productcatalogservice T44 info Query product with name and description 9SIQT8TOJO
+3.445 recommendationservice T45 INFO Query Recommendations
+3.446 productcatalogservice T43 info Query product with name and description OLJCESPC7Z
+3.446 productcatalogservice T45 info Start list products
+3.446 productcatalogservice T45 info Start parse catalog
+3.446 productcatalogservice T45 info Start query product catalog
+3.448 frontend T46 info Request started
+3.448 frontend T46 info View user cart start
+3.448 productcatalogservice T44 info Query product with name and description successfully
+3.449 productcatalogservice T43 info Query product with name and description successfully
+3.449 frontend T47 info Request started
+3.449 frontend T47 info Adding to cart started
+3.449 productcatalogservice T45 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.449 productcatalogservice T45 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.449 productcatalogservice T45 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.449 productcatalogservice T45 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.449 productcatalogservice T45 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.449 productcatalogservice T45 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.449 productcatalogservice T45 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.450 productcatalogservice T45 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.450 productcatalogservice T45 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.450 productcatalogservice T45 info Parse catalog successfully
+3.450 productcatalogservice T45 info List products end
+3.451 recommendationservice T45 INFO List Recommendations product_ids=['L9ECAV7KIM', '66VCHSJNUP', '6E92ZMYYFZ', 'LS4PSXUNUM', '0PUK6V6EV0']
+3.452 productcatalogservice T44 info Query product with name and description OLJCESPC7Z
+3.452 productcatalogservice T47 info Query product with name and description 1YMWWN1N4O
+3.452 productcatalogservice T43 info Query product with name and description 1YMWWN1N4O
+3.454 productcatalogservice T45 info Query product with name and description L9ECAV7KIM
+3.456 productcatalogservice T47 info Query product with name and description successfully
+3.456 productcatalogservice T44 info Query product with name and description successfully
+3.456 productcatalogservice T43 info Query product with name and description successfully
+3.457 productcatalogservice T45 info Query product with name and description successfully
+3.458 productcatalogservice T44 info Query product with name and description L9ECAV7KIM
+3.460 productcatalogservice T43 info Query product with name and description 6E92ZMYYFZ
+3.460 productcatalogservice T45 info Query product with name and description 66VCHSJNUP
+3.460 cartservice T47  AddItemAsync called with userId=72330e75-125e-4f5e-a858-eb9ba89727f8, productId=1YMWWN1N4O, quantity=2
+3.462 productcatalogservice T44 info Query product with name and description successfully
+3.463 frontend T47 info Adding to cart complete
+3.463 frontend T47 info Request complete
+3.463 productcatalogservice T45 info Query product with name and description successfully
+3.463 productcatalogservice T43 info Query product with name and description successfully
+3.464 frontend T43 info Choose Ad started
+3.464 productcatalogservice T44 info Query product with name and description LS4PSXUNUM
+3.465 frontend T48 info Request started
+3.465 frontend T48 info Serving product page started
+3.466 adservice T43  05:09:53.465 INFO  - Received ad request (context_words=[cookware])
+3.466 productcatalogservice T45 info Query product with name and description 6E92ZMYYFZ
+3.469 frontend T49 info Request started
+3.469 frontend T49 info View user cart start
+3.477 adservice T43  05:09:53.476 INFO  - Query items successfully.
+3.477 adservice T43  05:09:53.476 INFO  - Get Ads by Category start
+3.477 adservice T43  05:09:53.476 INFO  - Get Ads by Category finish
+3.478 frontend T43 info Choose Ad complete
+3.478 frontend T43 info Serving product page complete
+3.478 frontend T43 info Request complete
+3.483 currencyservice T46 info Getting supported currencies...
+3.483 currencyservice T46 info Getting currency data
+3.484 currencyservice T46 info Get currency data successful
+3.484 currencyservice T49 info Getting supported currencies...
+3.485 currencyservice T49 info Getting currency data
+3.485 currencyservice T49 info Get currency data successful
+3.486 cartservice T46  GetCartAsync called with userId=4c7ff7ca-460a-47ea-8ebf-adf0e4830193
+3.488 cartservice T49  GetCartAsync called with userId=72330e75-125e-4f5e-a858-eb9ba89727f8
+3.490 recommendationservice T46 INFO Query Recommendations
+3.492 recommendationservice T49 INFO Query Recommendations
+3.538 productcatalogservice T48 info Query product with name and description 6E92ZMYYFZ
+3.538 productcatalogservice T49 info Start list products
+3.538 productcatalogservice T46 info Start list products
+3.538 productcatalogservice T49 info Start parse catalog
+3.538 productcatalogservice T49 info Start query product catalog
+3.538 productcatalogservice T46 info Start parse catalog
+3.539 productcatalogservice T44 info Query product with name and description successfully
+3.540 frontend T44 info Choose Ad started
+3.541 adservice T44  05:09:53.541 INFO  - Received ad request (context_words=[photography, vintage])
+3.541 productcatalogservice T49 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.542 productcatalogservice T49 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.542 productcatalogservice T49 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.542 productcatalogservice T45 info Query product with name and description successfully
+3.542 productcatalogservice T48 info Query product with name and description successfully
+3.542 productcatalogservice T49 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.542 productcatalogservice T49 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.542 productcatalogservice T49 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.542 productcatalogservice T49 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.542 productcatalogservice T49 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.542 productcatalogservice T49 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.542 productcatalogservice T49 info Parse catalog successfully
+3.542 productcatalogservice T46 info Start query product catalog
+3.542 productcatalogservice T49 info List products end
+3.543 recommendationservice T49 INFO List Recommendations product_ids=['6E92ZMYYFZ', 'OLJCESPC7Z', 'L9ECAV7KIM', '66VCHSJNUP', '2ZYFJ3GM2N']
+3.544 productcatalogservice T45 info Query product with name and description LS4PSXUNUM
+3.545 productcatalogservice T46 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.545 productcatalogservice T46 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.545 productcatalogservice T46 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.545 productcatalogservice T46 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.545 productcatalogservice T46 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.545 productcatalogservice T46 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.545 productcatalogservice T46 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.545 productcatalogservice T46 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.545 productcatalogservice T46 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.545 productcatalogservice T46 info Parse catalog successfully
+3.545 productcatalogservice T46 info List products end
+3.546 currencyservice T48 info Getting supported currencies...
+3.546 productcatalogservice T49 info Query product with name and description 6E92ZMYYFZ
+3.546 currencyservice T48 info Getting currency data
+3.547 currencyservice T48 info Get currency data successful
+3.547 recommendationservice T46 INFO List Recommendations product_ids=['L9ECAV7KIM', '9SIQT8TOJO', '6E92ZMYYFZ', '0PUK6V6EV0', 'OLJCESPC7Z']
+3.548 productcatalogservice T45 info Query product with name and description successfully
+3.549 productcatalogservice T46 info Query product with name and description L9ECAV7KIM
+3.549 productcatalogservice T45 info Query product with name and description 0PUK6V6EV0
+3.549 productcatalogservice T49 info Query product with name and description successfully
+3.550 cartservice T48  GetCartAsync called with userId=eddec9ad-d324-41b0-ae9f-c5d3207754dd
+3.550 adservice T44  05:09:53.549 INFO  - Query items successfully.
+3.550 adservice T44  05:09:53.549 INFO  - Get Ads by Category start
+3.550 adservice T44  05:09:53.550 INFO  - Get Ads by Category finish
+3.551 productcatalogservice T49 info Query product with name and description OLJCESPC7Z
+3.552 productcatalogservice T46 info Query product with name and description successfully
+3.553 productcatalogservice T45 info Query product with name and description successfully
+3.553 productcatalogservice T46 info Query product with name and description 9SIQT8TOJO
+3.554 currencyservice T48 info Received conversion request
+3.554 frontend T45 info Choose Ad started
+3.554 currencyservice T48 info Getting currency data
+3.554 currencyservice T48 info Handles decimal or fractional carrying
+3.554 productcatalogservice T49 info Query product with name and description successfully
+3.554 currencyservice T48 info Handles decimal or fractional carrying
+3.555 currencyservice T48 info Conversion request successful
+3.555 adservice T45  05:09:53.554 INFO  - Received ad request (context_words=[cycling])
+3.555 currencyservice T48 info Get currency data successful
+3.556 productcatalogservice T49 info Query product with name and description L9ECAV7KIM
+3.557 productcatalogservice T46 info Query product with name and description successfully
+3.557 adservice T44  05:09:53.557 INFO  - Query items successfully.
+3.557 adservice T44  05:09:53.557 INFO  - Get Ads by Category start
+3.557 adservice T44  05:09:53.557 INFO  - Get Ads by Category finish
+3.558 recommendationservice T48 INFO Query Recommendations
+3.558 frontend T44 info Choose Ad complete
+3.558 frontend T44 info Serving product page complete
+3.558 frontend T44 info Request complete
+3.559 productcatalogservice T46 info Query product with name and description 6E92ZMYYFZ
+3.559 productcatalogservice T48 info Start list products
+3.559 productcatalogservice T48 info Start parse catalog
+3.559 productcatalogservice T48 info Start query product catalog
+3.559 productcatalogservice T49 info Query product with name and description successfully
+3.562 productcatalogservice T46 info Query product with name and description successfully
+3.562 productcatalogservice T49 info Query product with name and description 66VCHSJNUP
+3.564 adservice T45  05:09:53.563 INFO  - Query items successfully.
+3.564 adservice T45  05:09:53.563 INFO  - Get Ads by Category start
+3.564 adservice T45  05:09:53.563 INFO  - Get Ads by Category finish
+3.564 frontend T45 info Choose Ad complete
+3.565 frontend T45 info Serving product page complete
+3.565 frontend T45 info Request complete
+3.638 productcatalogservice T48 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.638 productcatalogservice T46 info Query product with name and description 0PUK6V6EV0
+3.638 productcatalogservice T48 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.638 productcatalogservice T48 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.638 productcatalogservice T48 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.638 productcatalogservice T48 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.638 productcatalogservice T48 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.638 productcatalogservice T48 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.639 productcatalogservice T48 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.639 productcatalogservice T48 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.639 productcatalogservice T48 info Parse catalog successfully
+3.639 productcatalogservice T48 info List products end
+3.640 recommendationservice T48 INFO List Recommendations product_ids=['66VCHSJNUP', '9SIQT8TOJO', '1YMWWN1N4O', '0PUK6V6EV0', '2ZYFJ3GM2N']
+3.643 productcatalogservice T49 info Query product with name and description successfully
+3.644 productcatalogservice T48 info Query product with name and description 66VCHSJNUP
+3.644 productcatalogservice T46 info Query product with name and description successfully
+3.646 productcatalogservice T49 info Query product with name and description 2ZYFJ3GM2N
+3.647 productcatalogservice T46 info Query product with name and description OLJCESPC7Z
+3.648 productcatalogservice T48 info Query product with name and description successfully
+3.651 productcatalogservice T49 info Query product with name and description successfully
+3.652 productcatalogservice T46 info Query product with name and description successfully
+3.652 productcatalogservice T48 info Query product with name and description 9SIQT8TOJO
+3.655 shippingservice T49 info [GetQuote] received request
+3.656 shippingservice T49 info [CreateQuoteFromCount] received request
+3.656 shippingservice T49 info [QuoteByCountFloat] received request
+3.656 shippingservice T49 info [QuoteByCountFloat] completed request
+3.656 shippingservice T49 info [CreateQuoteFromFloat] received request
+3.656 shippingservice T49 info [CreateQuoteFromFloat] completed request
+3.656 shippingservice T49 info [CreateQuoteFromCount] completed request
+3.656 shippingservice T49 info [GetQuote] completed request
+3.656 shippingservice T46 info [GetQuote] received request
+3.656 shippingservice T46 info [CreateQuoteFromCount] received request
+3.656 shippingservice T46 info [QuoteByCountFloat] received request
+3.656 shippingservice T46 info [QuoteByCountFloat] completed request
+3.656 shippingservice T46 info [CreateQuoteFromFloat] received request
+3.656 shippingservice T46 info [CreateQuoteFromFloat] completed request
+3.657 shippingservice T46 info [CreateQuoteFromCount] completed request
+3.657 shippingservice T46 info [GetQuote] completed request
+3.658 productcatalogservice T48 info Query product with name and description successfully
+3.660 currencyservice T49 info Received conversion request
+3.660 currencyservice T49 info Getting currency data
+3.661 currencyservice T49 info Handles decimal or fractional carrying
+3.661 currencyservice T49 info Handles decimal or fractional carrying
+3.661 currencyservice T49 info Conversion request successful
+3.662 productcatalogservice T48 info Query product with name and description 1YMWWN1N4O
+3.662 currencyservice T49 info Get currency data successful
+3.663 currencyservice T46 info Received conversion request
+3.663 currencyservice T46 info Getting currency data
+3.663 currencyservice T46 info Handles decimal or fractional carrying
+3.663 currencyservice T46 info Handles decimal or fractional carrying
+3.664 currencyservice T46 info Conversion request successful
+3.664 currencyservice T46 info Get currency data successful
+3.665 productcatalogservice T49 info Query product with name and description LS4PSXUNUM
+3.666 productcatalogservice T48 info Query product with name and description successfully
+3.669 productcatalogservice T46 info Query product with name and description 1YMWWN1N4O
+3.669 productcatalogservice T48 info Query product with name and description 0PUK6V6EV0
+3.671 productcatalogservice T49 info Query product with name and description successfully
+3.674 productcatalogservice T46 info Query product with name and description successfully
+3.675 currencyservice T49 info Received conversion request
+3.675 currencyservice T49 info Getting currency data
+3.675 currencyservice T49 info Handles decimal or fractional carrying
+3.675 productcatalogservice T48 info Query product with name and description successfully
+3.675 currencyservice T49 info Handles decimal or fractional carrying
+3.675 currencyservice T49 info Conversion request successful
+3.676 currencyservice T49 info Get currency data successful
+3.678 currencyservice T46 info Received conversion request
+3.678 currencyservice T46 info Getting currency data
+3.678 currencyservice T46 info Handles decimal or fractional carrying
+3.678 productcatalogservice T48 info Query product with name and description 2ZYFJ3GM2N
+3.679 currencyservice T46 info Handles decimal or fractional carrying
+3.679 currencyservice T46 info Conversion request successful
+3.679 productcatalogservice T49 info Query product with name and description 1YMWWN1N4O
+3.680 currencyservice T46 info Get currency data successful
+3.681 frontend T46 info View user cart complete
+3.681 frontend T46 info Request complete
+3.741 productcatalogservice T48 info Query product with name and description successfully
+3.742 frontend T48 info Choose Ad started
+3.744 adservice T48  05:09:53.743 INFO  - Received ad request (context_words=[gardening])
+3.745 productcatalogservice T49 info Query product with name and description successfully
+3.749 currencyservice T49 info Received conversion request
+3.749 currencyservice T49 info Getting currency data
+3.749 currencyservice T49 info Handles decimal or fractional carrying
+3.750 currencyservice T49 info Handles decimal or fractional carrying
+3.750 currencyservice T49 info Conversion request successful
+3.750 currencyservice T49 info Get currency data successful
+3.752 frontend T49 info View user cart complete
+3.752 frontend T49 info Request complete
+3.754 adservice T48  05:09:53.754 INFO  - Query items successfully.
+3.754 adservice T48  05:09:53.754 INFO  - Get Ads by Category start
+3.754 adservice T48  05:09:53.754 INFO  - Get Ads by Category finish
+3.755 frontend T48 info Choose Ad complete
+3.756 frontend T48 info Serving product page complete
+3.756 frontend T48 info Request complete
+3.838 frontend T50 info Request started
+3.838 frontend T50 info Serving product page started
+3.842 productcatalogservice T50 info Query product with name and description 6E92ZMYYFZ
+3.848 productcatalogservice T50 info Query product with name and description successfully
+3.853 currencyservice T50 info Getting supported currencies...
+3.853 currencyservice T50 info Getting currency data
+3.854 currencyservice T50 info Get currency data successful
+3.860 cartservice T50  GetCartAsync called with userId=58dc8246-f4c4-4547-9fa0-433f6598d729
+3.867 currencyservice T50 info Received conversion request
+3.867 currencyservice T50 info Getting currency data
+3.867 currencyservice T50 info Handles decimal or fractional carrying
+3.868 currencyservice T50 info Handles decimal or fractional carrying
+3.868 currencyservice T50 info Conversion request successful
+3.869 currencyservice T50 info Get currency data successful
+3.873 recommendationservice T50 INFO Query Recommendations
+3.876 productcatalogservice T50 info Start list products
+3.876 productcatalogservice T50 info Start parse catalog
+3.876 productcatalogservice T50 info Start query product catalog
+3.883 productcatalogservice T50 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+3.883 productcatalogservice T50 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+3.883 productcatalogservice T50 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+3.883 productcatalogservice T50 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+3.883 productcatalogservice T50 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+3.883 productcatalogservice T50 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+3.883 productcatalogservice T50 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+3.883 productcatalogservice T50 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+3.883 productcatalogservice T50 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+3.883 productcatalogservice T50 info Parse catalog successfully
+3.883 productcatalogservice T50 info List products end
+3.885 recommendationservice T50 INFO List Recommendations product_ids=['66VCHSJNUP', '1YMWWN1N4O', '2ZYFJ3GM2N', 'L9ECAV7KIM', '0PUK6V6EV0']
+3.888 productcatalogservice T50 info Query product with name and description 66VCHSJNUP
+3.892 productcatalogservice T50 info Query product with name and description successfully
+3.895 productcatalogservice T50 info Query product with name and description 1YMWWN1N4O
+3.901 productcatalogservice T50 info Query product with name and description successfully
+3.904 productcatalogservice T50 info Query product with name and description 2ZYFJ3GM2N
+3.909 productcatalogservice T50 info Query product with name and description successfully
+3.911 productcatalogservice T50 info Query product with name and description L9ECAV7KIM
+3.915 productcatalogservice T50 info Query product with name and description successfully
+3.917 productcatalogservice T50 info Query product with name and description 0PUK6V6EV0
+3.919 productcatalogservice T50 info Query product with name and description successfully
+3.920 frontend T50 info Choose Ad started
+3.921 adservice T50  05:09:53.921 INFO  - Received ad request (context_words=[gardening])
+3.930 adservice T50  05:09:53.929 INFO  - Query items successfully.
+3.930 adservice T50  05:09:53.929 INFO  - Get Ads by Category start
+3.930 adservice T50  05:09:53.929 INFO  - Get Ads by Category finish
+3.931 frontend T50 info Choose Ad complete
+3.931 frontend T50 info Serving product page complete
+3.931 frontend T50 info Request complete
+4.104 frontend T51 info Request started
+4.104 frontend T51 info Serving product page started
+4.110 productcatalogservice T51 info Query product with name and description 2ZYFJ3GM2N
+4.114 productcatalogservice T51 info Query product with name and description successfully
+4.120 currencyservice T51 info Getting supported currencies...
+4.120 currencyservice T51 info Getting currency data
+4.121 currencyservice T51 info Get currency data successful
+4.128 cartservice T51  GetCartAsync called with userId=c0ef6315-cac3-44d3-84e4-de5553161ebb
+4.133 currencyservice T51 info Received conversion request
+4.133 currencyservice T51 info Getting currency data
+4.133 currencyservice T51 info Handles decimal or fractional carrying
+4.133 currencyservice T51 info Handles decimal or fractional carrying
+4.134 currencyservice T51 info Conversion request successful
+4.134 currencyservice T51 info Get currency data successful
+4.138 recommendationservice T51 INFO Query Recommendations
+4.140 productcatalogservice T51 info Start list products
+4.140 productcatalogservice T51 info Start parse catalog
+4.140 productcatalogservice T51 info Start query product catalog
+4.143 productcatalogservice T51 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+4.143 productcatalogservice T51 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+4.143 productcatalogservice T51 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+4.143 productcatalogservice T51 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+4.143 productcatalogservice T51 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+4.143 productcatalogservice T51 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+4.143 productcatalogservice T51 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+4.143 productcatalogservice T51 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+4.143 productcatalogservice T51 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+4.143 productcatalogservice T51 info Parse catalog successfully
+4.143 productcatalogservice T51 info List products end
+4.144 recommendationservice T51 INFO List Recommendations product_ids=['1YMWWN1N4O', '9SIQT8TOJO', '6E92ZMYYFZ', '66VCHSJNUP', 'L9ECAV7KIM']
+4.153 productcatalogservice T51 info Query product with name and description 1YMWWN1N4O
+4.155 productcatalogservice T51 info Query product with name and description successfully
+4.163 productcatalogservice T51 info Query product with name and description 9SIQT8TOJO
+4.167 productcatalogservice T51 info Query product with name and description successfully
+4.172 productcatalogservice T51 info Query product with name and description 6E92ZMYYFZ
+4.176 productcatalogservice T51 info Query product with name and description successfully
+4.180 productcatalogservice T51 info Query product with name and description 66VCHSJNUP
+4.185 productcatalogservice T51 info Query product with name and description successfully
+4.187 productcatalogservice T51 info Query product with name and description L9ECAV7KIM
+4.191 productcatalogservice T51 info Query product with name and description successfully
+4.192 frontend T51 info Choose Ad started
+4.194 adservice T51  05:09:54.194 INFO  - Received ad request (context_words=[photography, vintage])
+4.215 adservice T51  05:09:54.214 INFO  - Query items successfully.
+4.215 adservice T51  05:09:54.214 INFO  - Get Ads by Category start
+4.215 adservice T51  05:09:54.214 INFO  - Get Ads by Category finish
+4.220 frontend T52 info Request started
+4.220 frontend T52 info Request home started
+4.224 currencyservice T52 info Getting supported currencies...
+4.224 currencyservice T52 info Getting currency data
+4.225 currencyservice T52 info Get currency data successful
+4.234 adservice T51  05:09:54.233 INFO  - Query items successfully.
+4.234 adservice T51  05:09:54.233 INFO  - Get Ads by Category start
+4.234 adservice T51  05:09:54.233 INFO  - Get Ads by Category finish
+4.235 frontend T51 info Choose Ad complete
+4.235 frontend T51 info Serving product page complete
+4.235 frontend T51 info Request complete
+4.238 productcatalogservice T52 info Start list products
+4.238 productcatalogservice T52 info Start parse catalog
+4.238 productcatalogservice T52 info Start query product catalog
+4.243 productcatalogservice T52 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+4.243 productcatalogservice T52 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+4.243 productcatalogservice T52 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+4.243 productcatalogservice T52 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+4.243 productcatalogservice T52 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+4.243 productcatalogservice T52 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+4.243 productcatalogservice T52 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+4.243 productcatalogservice T52 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+4.243 productcatalogservice T52 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+4.243 productcatalogservice T52 info Parse catalog successfully
+4.243 productcatalogservice T52 info List products end
+4.248 cartservice T52  GetCartAsync called with userId=59e62a54-a595-42b0-8450-647e563cfa33
+4.252 currencyservice T52 info Received conversion request
+4.252 currencyservice T52 info Getting currency data
+4.253 currencyservice T52 info Handles decimal or fractional carrying
+4.253 currencyservice T52 info Handles decimal or fractional carrying
+4.254 currencyservice T52 info Conversion request successful
+4.254 currencyservice T52 info Get currency data successful
+4.257 currencyservice T52 info Received conversion request
+4.257 currencyservice T52 info Getting currency data
+4.257 currencyservice T52 info Handles decimal or fractional carrying
+4.257 currencyservice T52 info Handles decimal or fractional carrying
+4.257 currencyservice T52 info Conversion request successful
+4.257 currencyservice T52 info Get currency data successful
+4.260 currencyservice T52 info Received conversion request
+4.261 currencyservice T52 info Getting currency data
+4.261 currencyservice T52 info Handles decimal or fractional carrying
+4.261 currencyservice T52 info Handles decimal or fractional carrying
+4.262 currencyservice T52 info Conversion request successful
+4.262 currencyservice T52 info Get currency data successful
+4.267 currencyservice T52 info Received conversion request
+4.267 currencyservice T52 info Getting currency data
+4.267 currencyservice T52 info Handles decimal or fractional carrying
+4.267 currencyservice T52 info Handles decimal or fractional carrying
+4.267 currencyservice T52 info Conversion request successful
+4.268 currencyservice T52 info Get currency data successful
+4.283 currencyservice T52 info Received conversion request
+4.283 currencyservice T52 info Getting currency data
+4.283 currencyservice T52 info Handles decimal or fractional carrying
+4.283 currencyservice T52 info Handles decimal or fractional carrying
+4.283 currencyservice T52 info Conversion request successful
+4.284 currencyservice T52 info Get currency data successful
+4.289 currencyservice T52 info Received conversion request
+4.289 currencyservice T52 info Getting currency data
+4.289 currencyservice T52 info Handles decimal or fractional carrying
+4.289 currencyservice T52 info Handles decimal or fractional carrying
+4.290 currencyservice T52 info Conversion request successful
+4.290 currencyservice T52 info Get currency data successful
+4.293 currencyservice T52 info Received conversion request
+4.293 currencyservice T52 info Getting currency data
+4.293 currencyservice T52 info Handles decimal or fractional carrying
+4.294 currencyservice T52 info Handles decimal or fractional carrying
+4.294 currencyservice T52 info Conversion request successful
+4.294 currencyservice T52 info Get currency data successful
+4.298 currencyservice T52 info Received conversion request
+4.298 currencyservice T52 info Getting currency data
+4.298 currencyservice T52 info Handles decimal or fractional carrying
+4.298 currencyservice T52 info Handles decimal or fractional carrying
+4.299 currencyservice T52 info Conversion request successful
+4.299 currencyservice T52 info Get currency data successful
+4.303 currencyservice T52 info Received conversion request
+4.303 currencyservice T52 info Getting currency data
+4.303 currencyservice T52 info Handles decimal or fractional carrying
+4.303 currencyservice T52 info Handles decimal or fractional carrying
+4.304 currencyservice T52 info Conversion request successful
+4.361 frontend T53 info Request started
+4.361 frontend T53 info Serving product page started
+4.367 productcatalogservice T53 info Query product with name and description LS4PSXUNUM
+4.372 productcatalogservice T53 info Query product with name and description successfully
+4.382 currencyservice T52 info Get currency data successful
+4.384 frontend T52 info Choose Ad started
+4.385 adservice T52  05:09:54.384 INFO  - Received ad request (context_words=[])
+4.385 adservice T52  05:09:54.385 INFO  - No context provided. Constructe random Ads start
+4.387 currencyservice T53 info Getting supported currencies...
+4.387 currencyservice T53 info Getting currency data
+4.388 currencyservice T53 info Get currency data successful
+4.392 cartservice T53  GetCartAsync called with userId=b9256ff1-27f1-4314-bcbe-6c5bce06392c
+4.400 currencyservice T53 info Received conversion request
+4.400 currencyservice T53 info Getting currency data
+4.400 currencyservice T53 info Handles decimal or fractional carrying
+4.400 currencyservice T53 info Handles decimal or fractional carrying
+4.401 currencyservice T53 info Conversion request successful
+4.401 currencyservice T53 info Get currency data successful
+4.406 recommendationservice T53 INFO Query Recommendations
+4.408 adservice T52  05:09:54.407 INFO  - Query items successfully.
+4.408 adservice T52  05:09:54.407 INFO  - Constructe random Ads finish
+4.408 productcatalogservice T53 info Start list products
+4.408 productcatalogservice T53 info Start parse catalog
+4.408 productcatalogservice T53 info Start query product catalog
+4.409 frontend T52 info Choose Ad complete
+4.409 frontend T52 info Request home complete
+4.409 frontend T52 info Request complete
+4.414 productcatalogservice T53 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+4.415 productcatalogservice T53 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+4.415 productcatalogservice T53 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+4.415 productcatalogservice T53 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+4.415 productcatalogservice T53 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+4.415 productcatalogservice T53 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+4.415 productcatalogservice T53 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+4.415 productcatalogservice T53 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+4.415 productcatalogservice T53 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+4.415 productcatalogservice T53 info Parse catalog successfully
+4.415 productcatalogservice T53 info List products end
+4.416 recommendationservice T53 INFO List Recommendations product_ids=['OLJCESPC7Z', '0PUK6V6EV0', 'L9ECAV7KIM', '66VCHSJNUP', '9SIQT8TOJO']
+4.422 productcatalogservice T53 info Query product with name and description OLJCESPC7Z
+4.427 productcatalogservice T53 info Query product with name and description successfully
+4.434 productcatalogservice T53 info Query product with name and description 0PUK6V6EV0
+4.437 productcatalogservice T53 info Query product with name and description successfully
+4.440 productcatalogservice T53 info Query product with name and description L9ECAV7KIM
+4.444 productcatalogservice T53 info Query product with name and description successfully
+4.447 productcatalogservice T53 info Query product with name and description 66VCHSJNUP
+4.450 productcatalogservice T53 info Query product with name and description successfully
+4.454 productcatalogservice T53 info Query product with name and description 9SIQT8TOJO
+4.457 productcatalogservice T53 info Query product with name and description successfully
+4.458 frontend T53 info Choose Ad started
+4.459 adservice T53  05:09:54.459 INFO  - Received ad request (context_words=[cookware])
+4.481 adservice T53  05:09:54.480 INFO  - Query items successfully.
+4.481 adservice T53  05:09:54.481 INFO  - Get Ads by Category start
+4.481 adservice T53  05:09:54.481 INFO  - Get Ads by Category finish
+4.482 frontend T53 info Choose Ad complete
+4.483 frontend T53 info Serving product page complete
+4.483 frontend T53 info Request complete
+4.684 frontend T54 info Request started
+4.684 frontend T54 info Serving product page started
+4.687 productcatalogservice T54 info Query product with name and description L9ECAV7KIM
+4.694 productcatalogservice T54 info Query product with name and description successfully
+4.698 currencyservice T54 info Getting supported currencies...
+4.698 currencyservice T54 info Getting currency data
+4.699 currencyservice T54 info Get currency data successful
+4.704 cartservice T54  GetCartAsync called with userId=b7c6bec2-0d0e-42dc-a224-064f6ce06fa9
+4.710 currencyservice T54 info Received conversion request
+4.710 currencyservice T54 info Getting currency data
+4.710 currencyservice T54 info Handles decimal or fractional carrying
+4.710 currencyservice T54 info Handles decimal or fractional carrying
+4.710 currencyservice T54 info Conversion request successful
+4.711 currencyservice T54 info Get currency data successful
+4.716 recommendationservice T54 INFO Query Recommendations
+4.718 productcatalogservice T54 info Start list products
+4.718 productcatalogservice T54 info Start parse catalog
+4.719 productcatalogservice T54 info Start query product catalog
+4.727 productcatalogservice T54 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+4.727 productcatalogservice T54 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+4.727 productcatalogservice T54 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+4.727 productcatalogservice T54 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+4.727 productcatalogservice T54 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+4.727 productcatalogservice T54 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+4.727 productcatalogservice T54 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+4.727 productcatalogservice T54 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+4.727 productcatalogservice T54 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+4.727 productcatalogservice T54 info Parse catalog successfully
+4.727 productcatalogservice T54 info List products end
+4.728 recommendationservice T54 INFO List Recommendations product_ids=['1YMWWN1N4O', '6E92ZMYYFZ', 'LS4PSXUNUM', '66VCHSJNUP', 'OLJCESPC7Z']
+4.733 productcatalogservice T54 info Query product with name and description 1YMWWN1N4O
+4.739 productcatalogservice T54 info Query product with name and description successfully
+4.743 productcatalogservice T54 info Query product with name and description 6E92ZMYYFZ
+4.749 productcatalogservice T54 info Query product with name and description successfully
+4.753 productcatalogservice T54 info Query product with name and description LS4PSXUNUM
+4.757 productcatalogservice T54 info Query product with name and description successfully
+4.761 productcatalogservice T54 info Query product with name and description 66VCHSJNUP
+4.764 productcatalogservice T54 info Query product with name and description successfully
+4.767 productcatalogservice T54 info Query product with name and description OLJCESPC7Z
+4.771 productcatalogservice T54 info Query product with name and description successfully
+4.771 frontend T54 info Choose Ad started
+4.773 adservice T54  05:09:54.772 INFO  - Received ad request (context_words=[gardening])
+4.795 adservice T54  05:09:54.794 INFO  - Query items successfully.
+4.795 adservice T54  05:09:54.794 INFO  - Get Ads by Category start
+4.795 adservice T54  05:09:54.794 INFO  - Get Ads by Category finish
+4.795 frontend T54 info Choose Ad complete
+4.796 frontend T54 info Serving product page complete
+4.796 frontend T54 info Request complete
+4.813 frontend T55 info Request started
+4.813 frontend T55 info Adding to cart started
+4.820 productcatalogservice T55 info Query product with name and description L9ECAV7KIM
+4.822 frontend T56 info Request started
+4.822 frontend T56 info Serving product page started
+4.823 productcatalogservice T55 info Query product with name and description successfully
+4.824 productcatalogservice T56 info Query product with name and description 1YMWWN1N4O
+4.827 productcatalogservice T56 info Query product with name and description successfully
+4.829 cartservice T55  AddItemAsync called with userId=b7c6bec2-0d0e-42dc-a224-064f6ce06fa9, productId=L9ECAV7KIM, quantity=1
+4.832 frontend T55 info Adding to cart complete
+4.832 frontend T55 info Request complete
+4.833 currencyservice T56 info Getting supported currencies...
+4.833 currencyservice T56 info Getting currency data
+4.834 currencyservice T56 info Get currency data successful
+4.839 cartservice T56  GetCartAsync called with userId=50870ed2-d693-48f4-b983-6018bf5803f5
+4.840 frontend T57 info Request started
+4.840 frontend T57 info View user cart start
+4.845 currencyservice T57 info Getting supported currencies...
+4.845 currencyservice T57 info Getting currency data
+4.845 currencyservice T57 info Get currency data successful
+4.847 currencyservice T56 info Received conversion request
+4.847 currencyservice T56 info Getting currency data
+4.847 currencyservice T56 info Handles decimal or fractional carrying
+4.847 currencyservice T56 info Handles decimal or fractional carrying
+4.847 currencyservice T56 info Conversion request successful
+4.847 currencyservice T56 info Get currency data successful
+4.850 cartservice T57  GetCartAsync called with userId=b7c6bec2-0d0e-42dc-a224-064f6ce06fa9
+4.853 recommendationservice T56 INFO Query Recommendations
+4.854 productcatalogservice T56 info Start list products
+4.854 productcatalogservice T56 info Start parse catalog
+4.854 productcatalogservice T56 info Start query product catalog
+4.856 recommendationservice T57 INFO Query Recommendations
+4.857 productcatalogservice T57 info Start list products
+4.857 productcatalogservice T57 info Start parse catalog
+4.859 productcatalogservice T56 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+4.859 productcatalogservice T56 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+4.859 productcatalogservice T56 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+4.859 productcatalogservice T56 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+4.859 productcatalogservice T56 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+4.859 productcatalogservice T56 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+4.859 productcatalogservice T56 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+4.859 productcatalogservice T56 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+4.859 productcatalogservice T56 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+4.859 productcatalogservice T56 info Parse catalog successfully
+4.859 productcatalogservice T56 info List products end
+4.859 productcatalogservice T57 info Start query product catalog
+4.860 recommendationservice T56 INFO List Recommendations product_ids=['L9ECAV7KIM', '9SIQT8TOJO', '0PUK6V6EV0', '66VCHSJNUP', 'LS4PSXUNUM']
+4.864 productcatalogservice T57 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+4.864 productcatalogservice T57 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+4.864 productcatalogservice T57 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+4.864 productcatalogservice T57 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+4.864 productcatalogservice T57 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+4.864 productcatalogservice T57 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+4.864 productcatalogservice T57 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+4.864 productcatalogservice T57 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+4.864 productcatalogservice T57 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+4.864 productcatalogservice T57 info Parse catalog successfully
+4.864 productcatalogservice T57 info List products end
+4.865 productcatalogservice T56 info Query product with name and description L9ECAV7KIM
+4.865 recommendationservice T57 INFO List Recommendations product_ids=['LS4PSXUNUM', '6E92ZMYYFZ', '9SIQT8TOJO', '1YMWWN1N4O', '66VCHSJNUP']
+4.868 productcatalogservice T56 info Query product with name and description successfully
+4.869 productcatalogservice T57 info Query product with name and description LS4PSXUNUM
+4.871 productcatalogservice T56 info Query product with name and description 9SIQT8TOJO
+4.873 productcatalogservice T57 info Query product with name and description successfully
+4.876 productcatalogservice T57 info Query product with name and description 6E92ZMYYFZ
+4.876 productcatalogservice T56 info Query product with name and description successfully
+4.880 productcatalogservice T56 info Query product with name and description 0PUK6V6EV0
+4.882 productcatalogservice T57 info Query product with name and description successfully
+4.885 productcatalogservice T57 info Query product with name and description 9SIQT8TOJO
+4.886 productcatalogservice T56 info Query product with name and description successfully
+4.891 productcatalogservice T56 info Query product with name and description 66VCHSJNUP
+4.893 productcatalogservice T57 info Query product with name and description successfully
+4.897 productcatalogservice T57 info Query product with name and description 1YMWWN1N4O
+4.897 productcatalogservice T56 info Query product with name and description successfully
+4.903 productcatalogservice T56 info Query product with name and description LS4PSXUNUM
+4.906 productcatalogservice T57 info Query product with name and description successfully
+4.911 productcatalogservice T56 info Query product with name and description successfully
+4.912 frontend T56 info Choose Ad started
+4.913 adservice T56  05:09:54.912 INFO  - Received ad request (context_words=[cookware])
+4.913 productcatalogservice T57 info Query product with name and description 66VCHSJNUP
+4.920 productcatalogservice T57 info Query product with name and description successfully
+4.924 shippingservice T57 info [GetQuote] received request
+4.925 shippingservice T57 info [CreateQuoteFromCount] received request
+4.925 shippingservice T57 info [QuoteByCountFloat] received request
+4.925 shippingservice T57 info [QuoteByCountFloat] completed request
+4.925 shippingservice T57 info [CreateQuoteFromFloat] received request
+4.925 shippingservice T57 info [CreateQuoteFromFloat] completed request
+4.925 shippingservice T57 info [CreateQuoteFromCount] completed request
+4.925 shippingservice T57 info [GetQuote] completed request
+4.930 currencyservice T57 info Received conversion request
+4.930 currencyservice T57 info Getting currency data
+4.930 currencyservice T57 info Handles decimal or fractional carrying
+4.930 currencyservice T57 info Handles decimal or fractional carrying
+4.931 currencyservice T57 info Conversion request successful
+4.931 currencyservice T57 info Get currency data successful
+4.934 adservice T56  05:09:54.934 INFO  - Query items successfully.
+4.934 adservice T56  05:09:54.934 INFO  - Get Ads by Category start
+4.934 adservice T56  05:09:54.934 INFO  - Get Ads by Category finish
+4.935 frontend T56 info Choose Ad complete
+4.935 frontend T56 info Serving product page complete
+4.935 frontend T56 info Request complete
+4.938 productcatalogservice T57 info Query product with name and description L9ECAV7KIM
+4.948 productcatalogservice T57 info Query product with name and description successfully
+4.952 currencyservice T57 info Received conversion request
+4.952 currencyservice T57 info Getting currency data
+4.952 currencyservice T57 info Handles decimal or fractional carrying
+4.952 currencyservice T57 info Handles decimal or fractional carrying
+4.952 currencyservice T57 info Conversion request successful
+4.953 currencyservice T57 info Get currency data successful
+4.954 frontend T57 info View user cart complete
+4.954 frontend T57 info Request complete
+5.690 frontend T58 info Request started
+5.690 frontend T58 info Serving product page started
+5.695 productcatalogservice T58 info Query product with name and description LS4PSXUNUM
+5.707 productcatalogservice T58 info Query product with name and description successfully
+5.713 currencyservice T58 info Getting supported currencies...
+5.713 currencyservice T58 info Getting currency data
+5.714 currencyservice T58 info Get currency data successful
+5.720 cartservice T58  GetCartAsync called with userId=76b7c639-12b4-4952-a6af-2168a9a4eb1d
+5.726 currencyservice T58 info Received conversion request
+5.726 currencyservice T58 info Getting currency data
+5.726 currencyservice T58 info Handles decimal or fractional carrying
+5.727 currencyservice T58 info Handles decimal or fractional carrying
+5.727 currencyservice T58 info Conversion request successful
+5.727 currencyservice T58 info Get currency data successful
+5.731 recommendationservice T58 INFO Query Recommendations
+5.735 productcatalogservice T58 info Start list products
+5.735 productcatalogservice T58 info Start parse catalog
+5.735 productcatalogservice T58 info Start query product catalog
+5.750 productcatalogservice T58 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+5.750 productcatalogservice T58 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+5.750 productcatalogservice T58 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+5.750 productcatalogservice T58 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+5.750 productcatalogservice T58 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+5.750 productcatalogservice T58 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+5.750 productcatalogservice T58 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+5.750 productcatalogservice T58 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+5.750 productcatalogservice T58 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+5.750 productcatalogservice T58 info Parse catalog successfully
+5.750 productcatalogservice T58 info List products end
+5.752 recommendationservice T58 INFO List Recommendations product_ids=['6E92ZMYYFZ', '1YMWWN1N4O', '9SIQT8TOJO', '66VCHSJNUP', '2ZYFJ3GM2N']
+5.763 productcatalogservice T58 info Query product with name and description 6E92ZMYYFZ
+5.774 productcatalogservice T58 info Query product with name and description successfully
+5.779 productcatalogservice T58 info Query product with name and description 1YMWWN1N4O
+5.789 productcatalogservice T58 info Query product with name and description successfully
+5.801 productcatalogservice T58 info Query product with name and description 9SIQT8TOJO
+5.810 productcatalogservice T58 info Query product with name and description successfully
+5.821 productcatalogservice T58 info Query product with name and description 66VCHSJNUP
+5.829 productcatalogservice T58 info Query product with name and description successfully
+5.835 productcatalogservice T58 info Query product with name and description 2ZYFJ3GM2N
+5.842 productcatalogservice T58 info Query product with name and description successfully
+5.843 frontend T58 info Choose Ad started
+5.845 adservice T58  05:09:55.844 INFO  - Received ad request (context_words=[cookware])
+5.873 adservice T58  05:09:55.873 INFO  - Query items successfully.
+5.873 adservice T58  05:09:55.873 INFO  - Get Ads by Category start
+5.873 adservice T58  05:09:55.873 INFO  - Get Ads by Category finish
+5.874 frontend T58 info Choose Ad complete
+5.875 frontend T58 info Serving product page complete
+5.875 frontend T58 info Request complete
+5.999 frontend T59 info Request started
+6.000 frontend T59 info Serving product page started
+6.006 productcatalogservice T59 info Query product with name and description 6E92ZMYYFZ
+6.010 productcatalogservice T59 info Query product with name and description successfully
+6.017 currencyservice T59 info Getting supported currencies...
+6.017 currencyservice T59 info Getting currency data
+6.019 currencyservice T59 info Get currency data successful
+6.024 cartservice T59  GetCartAsync called with userId=58dc8246-f4c4-4547-9fa0-433f6598d729
+6.032 currencyservice T59 info Received conversion request
+6.032 currencyservice T59 info Getting currency data
+6.032 currencyservice T59 info Handles decimal or fractional carrying
+6.033 currencyservice T59 info Handles decimal or fractional carrying
+6.033 currencyservice T59 info Conversion request successful
+6.033 currencyservice T59 info Get currency data successful
+6.038 recommendationservice T59 INFO Query Recommendations
+6.039 productcatalogservice T59 info Start list products
+6.039 productcatalogservice T59 info Start parse catalog
+6.039 productcatalogservice T59 info Start query product catalog
+6.043 productcatalogservice T59 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+6.044 productcatalogservice T59 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+6.044 productcatalogservice T59 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+6.044 productcatalogservice T59 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+6.044 productcatalogservice T59 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+6.044 productcatalogservice T59 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+6.044 productcatalogservice T59 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+6.044 productcatalogservice T59 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+6.044 productcatalogservice T59 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+6.044 productcatalogservice T59 info Parse catalog successfully
+6.044 productcatalogservice T59 info List products end
+6.045 recommendationservice T59 INFO List Recommendations product_ids=['9SIQT8TOJO', 'L9ECAV7KIM', '0PUK6V6EV0', '1YMWWN1N4O', 'OLJCESPC7Z']
+6.049 productcatalogservice T59 info Query product with name and description 9SIQT8TOJO
+6.052 productcatalogservice T59 info Query product with name and description successfully
+6.060 productcatalogservice T59 info Query product with name and description L9ECAV7KIM
+6.063 productcatalogservice T59 info Query product with name and description successfully
+6.071 frontend T60 info Request started
+6.071 frontend T60 info Serving product page started
+6.071 productcatalogservice T59 info Query product with name and description 0PUK6V6EV0
+6.074 productcatalogservice T59 info Query product with name and description successfully
+6.079 productcatalogservice T60 info Query product with name and description 1YMWWN1N4O
+6.081 productcatalogservice T59 info Query product with name and description 1YMWWN1N4O
+6.082 productcatalogservice T60 info Query product with name and description successfully
+6.084 productcatalogservice T59 info Query product with name and description successfully
+6.094 currencyservice T60 info Getting supported currencies...
+6.094 currencyservice T60 info Getting currency data
+6.095 currencyservice T60 info Get currency data successful
+6.095 productcatalogservice T59 info Query product with name and description OLJCESPC7Z
+6.098 productcatalogservice T59 info Query product with name and description successfully
+6.099 frontend T59 info Choose Ad started
+6.099 cartservice T60  GetCartAsync called with userId=8ba6e957-437d-4b3a-a7c5-c994c2ea0c9e
+6.100 adservice T59  05:09:56.100 INFO  - Received ad request (context_words=[gardening])
+6.104 frontend T61 info Request started
+6.104 frontend T61 info Serving product page started
+6.107 currencyservice T60 info Received conversion request
+6.107 currencyservice T60 info Getting currency data
+6.107 currencyservice T60 info Handles decimal or fractional carrying
+6.107 currencyservice T60 info Handles decimal or fractional carrying
+6.108 currencyservice T60 info Conversion request successful
+6.108 currencyservice T60 info Get currency data successful
+6.111 productcatalogservice T61 info Query product with name and description 66VCHSJNUP
+6.113 recommendationservice T60 INFO Query Recommendations
+6.114 productcatalogservice T60 info Start list products
+6.114 productcatalogservice T60 info Start parse catalog
+6.114 productcatalogservice T60 info Start query product catalog
+6.115 productcatalogservice T61 info Query product with name and description successfully
+6.117 productcatalogservice T60 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+6.117 productcatalogservice T60 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+6.117 productcatalogservice T60 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+6.117 productcatalogservice T60 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+6.117 productcatalogservice T60 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+6.117 productcatalogservice T60 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+6.117 productcatalogservice T60 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+6.117 productcatalogservice T60 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+6.117 productcatalogservice T60 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+6.117 productcatalogservice T60 info Parse catalog successfully
+6.117 productcatalogservice T60 info List products end
+6.119 recommendationservice T60 INFO List Recommendations product_ids=['6E92ZMYYFZ', 'L9ECAV7KIM', '9SIQT8TOJO', '66VCHSJNUP', '2ZYFJ3GM2N']
+6.121 currencyservice T61 info Getting supported currencies...
+6.121 currencyservice T61 info Getting currency data
+6.122 currencyservice T61 info Get currency data successful
+6.125 cartservice T61  GetCartAsync called with userId=2f834b6f-5bb6-43a8-9d65-71c71fc0b142
+6.129 productcatalogservice T60 info Query product with name and description 6E92ZMYYFZ
+6.132 productcatalogservice T60 info Query product with name and description successfully
+6.135 currencyservice T61 info Received conversion request
+6.135 currencyservice T61 info Getting currency data
+6.135 currencyservice T61 info Handles decimal or fractional carrying
+6.135 currencyservice T61 info Handles decimal or fractional carrying
+6.135 currencyservice T61 info Conversion request successful
+6.136 currencyservice T61 info Get currency data successful
+6.139 recommendationservice T61 INFO Query Recommendations
+6.141 productcatalogservice T61 info Start list products
+6.141 productcatalogservice T61 info Start parse catalog
+6.141 productcatalogservice T61 info Start query product catalog
+6.142 adservice T59  05:09:56.141 INFO  - Query items successfully.
+6.142 adservice T59  05:09:56.141 INFO  - Get Ads by Category start
+6.142 adservice T59  05:09:56.142 INFO  - Get Ads by Category finish
+6.142 productcatalogservice T60 info Query product with name and description L9ECAV7KIM
+6.143 frontend T59 info Choose Ad complete
+6.143 frontend T59 info Serving product page complete
+6.143 frontend T59 info Request complete
+6.144 productcatalogservice T61 info get results: {0PUK6V6EV0 Vintage Record Player It still works. /static/img/products/record-player.jpg currency_code:"USD" units:65 nanos:500000000  [music vintage] {} [] 0}
+6.144 productcatalogservice T61 info get results: {1YMWWN1N4O Home Barista Kit Always wanted to brew coffee with Chemex and Aeropress at home? /static/img/products/barista-kit.jpg currency_code:"USD" units:124  [cookware] {} [] 0}
+6.144 productcatalogservice T61 info get results: {2ZYFJ3GM2N Film Camera This camera looks like it's a film camera, but it's actually digital. /static/img/products/film-camera.jpg currency_code:"USD" units:2245  [photography vintage] {} [] 0}
+6.144 productcatalogservice T61 info get results: {66VCHSJNUP Antique Camera It probably doesn't work anyway. /static/img/products/camera-lens.jpg currency_code:"USD" units:12 nanos:490000000  [photography vintage] {} [] 0}
+6.144 productcatalogservice T61 info get results: {6E92ZMYYFZ Air Plant Have you ever wondered whether air plants need water? Buy one and figure out. /static/img/products/air-plant.jpg currency_code:"USD" units:12 nanos:300000000  [gardening] {} [] 0}
+6.144 productcatalogservice T61 info get results: {9SIQT8TOJO City Bike This single gear bike probably cannot climb the hills of San Francisco. /static/img/products/city-bike.jpg currency_code:"USD" units:789 nanos:500000000  [cycling] {} [] 0}
+6.144 productcatalogservice T61 info get results: {L9ECAV7KIM Terrarium This terrarium will looks great in your white painted living room. /static/img/products/terrarium.jpg currency_code:"USD" units:36 nanos:450000000  [gardening] {} [] 0}
+6.144 productcatalogservice T61 info get results: {LS4PSXUNUM Metal Camping Mug You probably don't go camping that often but this is better than plastic cups. /static/img/products/camp-mug.jpg currency_code:"USD" units:24 nanos:330000000  [cookware] {} [] 0}
+6.144 productcatalogservice T61 info get results: {OLJCESPC7Z Vintage Typewriter This typewriter looks good in your living room. /static/img/products/typewriter.jpg currency_code:"USD" units:67 nanos:990000000  [vintage] {} [] 0}
+6.144 productcatalogservice T61 info Parse catalog successfully
+6.145 productcatalogservice T61 info List products end
+6.145 productcatalogservice T60 info Query product with name and description successfully
+6.145 recommendationservice T61 INFO List Recommendations product_ids=['2ZYFJ3GM2N', 'LS4PSXUNUM', 'L9ECAV7KIM', 'OLJCESPC7Z', '1YMWWN1N4O']
+6.153 productcatalogservice T61 info Query product with name and description 2ZYFJ3GM2N
+6.153 productcatalogservice T60 info Query product with name and description 9SIQT8TOJO
+6.156 productcatalogservice T61 info Query product with name and description successfully
+6.156 productcatalogservice T60 info Query product with name and description successfully
+6.165 productcatalogservice T61 info Query product with name and description LS4PSXUNUM
+6.165 productcatalogservice T60 info Query product with name and description 66VCHSJNUP
+6.169 productcatalogservice T60 info Query product with name and description successfully
+6.169 productcatalogservice T61 info Query product with name and description successfully
+6.177 productcatalogservice T61 info Query product with name and description L9ECAV7KIM
+6.177 productcatalogservice T60 info Query product with name and description 2ZYFJ3GM2N
+6.180 productcatalogservice T60 info Query product with name and description successfully
+6.181 productcatalogservice T61 info Query product with name and description successfully
+6.181 frontend T60 info Choose Ad started
+6.182 adservice T60  05:09:56.182 INFO  - Received ad request (context_words=[cookware])
+6.189 productcatalogservice T61 info Query product with name and description OLJCESPC7Z
+6.204 adservice T60  05:09:56.204 INFO  - Query items successfully.
+6.204 adservice T60  05:09:56.204 INFO  - Get Ads by Category start
+6.204 adservice T60  05:09:56.204 INFO  - Get Ads by Category finish
+6.205 frontend T60 info Choose Ad complete
+6.205 frontend T60 info Serving product page complete
+6.205 frontend T60 info Request complete
+6.238 productcatalogservice T61 info Query product with name and description successfully
+6.244 productcatalogservice T61 info Query product with name and description 1YMWWN1N4O
+6.253 productcatalogservice T61 info Query product with name and description successfully
+6.254 frontend T61 info Choose Ad started
+6.255 adservice T61  05:09:56.254 INFO  - Received ad request (context_words=[photography, vintage])
+6.277 adservice T61  05:09:56.276 INFO  - Query items successfully.
+6.277 adservice T61  05:09:56.276 INFO  - Get Ads by Category start
+6.277 adservice T61  05:09:56.276 INFO  - Get Ads by Category finish
+6.298 adservice T61  05:09:56.298 INFO  - Query items successfully.
+6.298 adservice T61  05:09:56.298 INFO  - Get Ads by Category start
+6.298 adservice T61  05:09:56.298 INFO  - Get Ads by Category finish
+6.299 frontend T61 info Choose Ad complete
+6.299 frontend T61 info Serving product page complete
+6.299 frontend T61 info Request complete
