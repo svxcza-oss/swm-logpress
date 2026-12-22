@@ -1,0 +1,173 @@
+{
+  "incident_id": "2022-08-23_130209_checkoutservice_exception",
+  "incident": {
+    "inject_time": "2022-08-23 13:02:09",
+    "inject_timestamp": "1661259729",
+    "inject_pod": "checkoutservice-578fcf4766-9csqn",
+    "inject_type": "exception"
+  },
+  "investigation_window_seconds": 60,
+  "searched_csv_files": [
+    "13_02_log.csv",
+    "13_03_log.csv",
+    "13_04_log.csv"
+  ],
+  "evidence_status": "candidate_unverified",
+  "evidence_rule": "checkoutservice exception payment-connect ERROR pattern",
+  "candidate_count": 19,
+  "trace_count": 19,
+  "evidence_candidates": [
+    {
+      "timestamp_ns": "1661259739300310002",
+      "trace_id": "501709c90a6952d281210cd54c2b68d8",
+      "csv_file": "13_02_log.csv",
+      "csv_row_index": 8409,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259742296564012",
+      "trace_id": "e640af8b5fad6038b8de34785d639bba",
+      "csv_file": "13_02_log.csv",
+      "csv_row_index": 23009,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259745386208248",
+      "trace_id": "307d78e8750ecba87c4d599805f6b363",
+      "csv_file": "13_02_log.csv",
+      "csv_row_index": 4859,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259745796035908",
+      "trace_id": "afb1e48c8b6d062d811532ae0a0664b6",
+      "csv_file": "13_02_log.csv",
+      "csv_row_index": 18008,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259750813353041",
+      "trace_id": "a44766effaabf4cb9fd3797594b0e53e",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 16241,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259753427724672",
+      "trace_id": "3ed25dec165ca6303309f40ae7433f8c",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 6291,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259755888120888",
+      "trace_id": "1ba3827c998748bf8ef5af08ff958ced",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 3210,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259756488248383",
+      "trace_id": "1a080cd3886de54c1de8112d9512120a",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 2774,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259758497039624",
+      "trace_id": "f179654031224e43ad60dbf233036e38",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 23374,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259759694909502",
+      "trace_id": "78506a8cf0fc2cd7f548305889f73f85",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 11878,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259760689603903",
+      "trace_id": "56d609cd41a30a1f3fc4a6f907538111",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 8834,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259760700723982",
+      "trace_id": "b102988f69124f5bc10fb5ca54609f1b",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 17466,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259762802528348",
+      "trace_id": "866b897c26d46e49855a2659a1a7b402",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 13145,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259769787443060",
+      "trace_id": "034d7ba03a158b63e1e68101b665103c",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 453,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259774390378236",
+      "trace_id": "80d314daa929bea12d3b153790f0fa1f",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 12967,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259777724630032",
+      "trace_id": "aff92d5a25d2c6b8a934151a3d6b2e0d",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 17414,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259783509083440",
+      "trace_id": "a4a48b2d025a2bb4ec064341d246b112",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 16143,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259784387581407",
+      "trace_id": "3669fe871652e6adceb809f051b684cc",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 5717,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661259788491648424",
+      "trace_id": "38d1c22f8f04bae5f2d36a5a2e124624",
+      "csv_file": "13_03_log.csv",
+      "csv_row_index": 5757,
+      "message_pattern": "Failed to connect payment service",
+      "evidence_status": "candidate_unverified"
+    }
+  ]
+}
