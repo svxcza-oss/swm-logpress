@@ -1,0 +1,309 @@
+{
+  "incident_id": "2022-08-23_122723_frontend_exception",
+  "incident": {
+    "inject_time": "2022-08-23 12:27:23",
+    "inject_timestamp": "1661257643",
+    "inject_pod": "frontend-579b9bff58-t2dbm",
+    "inject_type": "exception"
+  },
+  "investigation_window_seconds": 60,
+  "searched_csv_files": [
+    "12_27_log.csv",
+    "12_28_log.csv",
+    "12_29_log.csv"
+  ],
+  "evidence_status": "candidate_unverified",
+  "evidence_rule": "frontend exception place-order ERROR pattern",
+  "candidate_count": 36,
+  "trace_count": 18,
+  "evidence_candidates": [
+    {
+      "timestamp_ns": "1661257644650857479",
+      "trace_id": "99498f50c4aa30a07c9913d2a75cb15f",
+      "csv_file": "12_27_log.csv",
+      "csv_row_index": 14753,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257644650931446",
+      "trace_id": "99498f50c4aa30a07c9913d2a75cb15f",
+      "csv_file": "12_27_log.csv",
+      "csv_row_index": 14752,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257653220654806",
+      "trace_id": "491030168afcd0feaa6ad76bc7f46253",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 6136,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257653220706564",
+      "trace_id": "491030168afcd0feaa6ad76bc7f46253",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 6135,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257655916302076",
+      "trace_id": "a460beb795fbf0515437e770504e90b2",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 17116,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257655916365184",
+      "trace_id": "a460beb795fbf0515437e770504e90b2",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 17115,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257656207879061",
+      "trace_id": "8e152a5474e23409026dadc5919642e0",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 14398,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257656207935103",
+      "trace_id": "8e152a5474e23409026dadc5919642e0",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 14397,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257661598277743",
+      "trace_id": "6adf30a47f12a225140b88af7621d765",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 9731,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257661598327662",
+      "trace_id": "6adf30a47f12a225140b88af7621d765",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 9730,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257664422153588",
+      "trace_id": "8889c252b5bbc6f7b2dc82323d5dca27",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 13917,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257664422223555",
+      "trace_id": "8889c252b5bbc6f7b2dc82323d5dca27",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 13916,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257670117157019",
+      "trace_id": "e278b195bf0b5729ba2bfcc2bf2dfc7a",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 22145,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257670117224432",
+      "trace_id": "e278b195bf0b5729ba2bfcc2bf2dfc7a",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 22144,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257675837607925",
+      "trace_id": "6a89c6b953b05afbbe2741c041dc3f3b",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 9680,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257675837687756",
+      "trace_id": "6a89c6b953b05afbbe2741c041dc3f3b",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 9679,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257678923613396",
+      "trace_id": "7ba715175cc58e9aeb8b23a923312d31",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 11617,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257678923672686",
+      "trace_id": "7ba715175cc58e9aeb8b23a923312d31",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 11616,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257683516115144",
+      "trace_id": "cc5f8c2b3b39612f77aaa8d58e224986",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 19937,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257683516187467",
+      "trace_id": "cc5f8c2b3b39612f77aaa8d58e224986",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 19936,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257688605169827",
+      "trace_id": "859f969ad3cd84ca556e6360fcb3cc38",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 12966,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257688605230729",
+      "trace_id": "859f969ad3cd84ca556e6360fcb3cc38",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 12965,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257688726690360",
+      "trace_id": "2122e34bff2645f144984aff0ba74236",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 2682,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257688726764315",
+      "trace_id": "2122e34bff2645f144984aff0ba74236",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 2681,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257690609843275",
+      "trace_id": "b4127e259e3a8eb5aaec3fa22f970fdf",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 17821,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257690609897141",
+      "trace_id": "b4127e259e3a8eb5aaec3fa22f970fdf",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 17820,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257690893057979",
+      "trace_id": "3095cc90e5975c9bfed720ce45683d80",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 4337,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257690893128448",
+      "trace_id": "3095cc90e5975c9bfed720ce45683d80",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 4336,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257691011432979",
+      "trace_id": "f2264844e8a575d6334d57d103d9f775",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 23732,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257691011519897",
+      "trace_id": "f2264844e8a575d6334d57d103d9f775",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 23731,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257699016457135",
+      "trace_id": "2610f7e5335f146d224e187da3a266a6",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 3154,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257699016514092",
+      "trace_id": "2610f7e5335f146d224e187da3a266a6",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 3153,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257699112242983",
+      "trace_id": "728f60a5e7d0bbb7d4a6b9cfd9a85d22",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 10932,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257699112310910",
+      "trace_id": "728f60a5e7d0bbb7d4a6b9cfd9a85d22",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 10931,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257701927729799",
+      "trace_id": "953ce489f649e1adaefff7076be5f8eb",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 15151,
+      "message_pattern": "Failed to complete the order",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661257701927792806",
+      "trace_id": "953ce489f649e1adaefff7076be5f8eb",
+      "csv_file": "12_28_log.csv",
+      "csv_row_index": 15150,
+      "message_pattern": "Request error",
+      "evidence_status": "candidate_unverified"
+    }
+  ]
+}

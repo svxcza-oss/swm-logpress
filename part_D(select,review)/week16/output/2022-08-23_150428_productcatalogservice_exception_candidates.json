@@ -1,0 +1,2949 @@
+{
+  "incident_id": "2022-08-23_150428_productcatalogservice_exception",
+  "incident": {
+    "inject_time": "2022-08-23 15:04:28",
+    "inject_timestamp": "1661267068",
+    "inject_pod": "productcatalogservice-668d5f85fb-jhwx9",
+    "inject_type": "exception"
+  },
+  "investigation_window_seconds": 60,
+  "searched_csv_files": [
+    "15_04_log.csv",
+    "15_05_log.csv",
+    "15_06_log.csv"
+  ],
+  "evidence_status": "candidate_unverified",
+  "evidence_rule": "productcatalog exception mysql-scan WARNING pattern",
+  "candidate_count": 366,
+  "trace_count": 366,
+  "evidence_candidates": [
+    {
+      "timestamp_ns": "1661267069454755756",
+      "trace_id": "f2e47989330e2dc98017784eec075bc6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9417,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267069582478979",
+      "trace_id": "b5e3be6983f4be5b2f26dc2d23465a1a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7131,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267069582506265",
+      "trace_id": "b6be15436df13eed7ec9c60eca3b956d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7152,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267069716497476",
+      "trace_id": "58cb83e0b3ec95206dad0ac018b709b5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3654,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267069889500813",
+      "trace_id": "8daaf71ee460944a939003025adc738b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5903,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267069970934579",
+      "trace_id": "7b26c167e1e087dcaffa1b738cb8cdc8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5200,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267070202286257",
+      "trace_id": "4ed5bb380b76f1880d51f541deecf504",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3217,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267070638087054",
+      "trace_id": "afc315365fa551e9452edccdbbcdd8db",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6942,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267070661877313",
+      "trace_id": "743080fb8531fd0e88e8f3e3662fe629",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4920,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267070820119815",
+      "trace_id": "61fe50a7d70d92bf13da84ba1a9108b2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4436,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267070844656219",
+      "trace_id": "ca0c16491a6225f083e6bce762cd6465",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8025,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267071019779071",
+      "trace_id": "f8bf6552a7eda7f1cd5da8b3f626d5e9",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9604,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267071304144178",
+      "trace_id": "75527d31d301751703ca8a1eef8dbb00",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4888,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267071394247293",
+      "trace_id": "87e523069ef6376d68100513e21168b8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5652,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267071673823720",
+      "trace_id": "2ea834a17df790bf35afabed458cfb82",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1846,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267072091527934",
+      "trace_id": "f16e414503c772c5591e4cdd0afcbbf5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9426,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267072553725776",
+      "trace_id": "10c81d4abe66d1549f675111102b8935",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 593,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267072582820830",
+      "trace_id": "206c371e9a47be7e92c67672ce9b7771",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1194,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267072806536907",
+      "trace_id": "5af08e24dced64fc8465d09de59dbed1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3809,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267072916504107",
+      "trace_id": "18588dd838d14084feda893ca74b141f",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 835,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267073010300799",
+      "trace_id": "d25e24c214123f8044fbfc7cbbf7e3c5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8198,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267073062866925",
+      "trace_id": "636838052eaf28156cba87ef943fdcf3",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4511,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267073770642564",
+      "trace_id": "89a18a635d8ccf1e15cfe718cd5f1356",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5763,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267073780143764",
+      "trace_id": "c8bf660d9cf620c07b076151da588469",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7966,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267073973673562",
+      "trace_id": "36cfe36c8bd82c842df45dbe5d279776",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2098,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267074593271431",
+      "trace_id": "8757680a0c9e1cd020c4dd64ac69d1cf",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5659,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267074604338420",
+      "trace_id": "fd05ab0125edb24f6c5f5d79ce21ef2e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9865,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267074751115758",
+      "trace_id": "ff1cd16a1f3fa077f95187e912a3af02",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 10143,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267074946071391",
+      "trace_id": "df5097989c48f4be8522c16b48ec6588",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8792,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075161063559",
+      "trace_id": "fe56a35cbc6866652825c852eb86d3b0",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9968,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075165307944",
+      "trace_id": "e8a43c28e05b88640d899eaf1697987a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9107,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075182993361",
+      "trace_id": "6f16cd24ba25901f72b9950466d3d76b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4790,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075214524690",
+      "trace_id": "9215ffc30fd970fdb76e3534da3d3380",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5953,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075603056403",
+      "trace_id": "7374ef8539c10c29bdab4d795b514ec7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4929,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075752642561",
+      "trace_id": "ccaff4d428c5bffee2451741d7e51e8d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8125,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075808728036",
+      "trace_id": "8a7abc92d3f922153a54443699acf069",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5852,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075819777958",
+      "trace_id": "5edc5d5614cdfa30eb22fdd7aaca0c04",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4240,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267075826789384",
+      "trace_id": "9c9f97d85d2f768107d2936dae1428c8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6289,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267076018713587",
+      "trace_id": "3aebb3323ec84606617129c572aea360",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2281,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267076456747059",
+      "trace_id": "641ba4b00a227c24489d1d1bdcd6fa10",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4470,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267076508748440",
+      "trace_id": "f75cd655c0235b49962475b4e3470502",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9569,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267076769672675",
+      "trace_id": "aa7e9ea8af3a4a555d2c6ec7867e3c57",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6812,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267076989365638",
+      "trace_id": "81904da090e9e6638c95ec937c23f47c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5524,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267076989394699",
+      "trace_id": "fded61006f4e770b78cd757e8b6beb9c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9961,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267076989423729",
+      "trace_id": "30666fbb30e257378fea8fcfede6e550",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1892,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267077056368854",
+      "trace_id": "56d42e1e3c2d3de2d8843a654aa11fd3",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3522,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267077208869278",
+      "trace_id": "e1dfc40f5077d89aa25157966a4d4b57",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9048,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267077235715851",
+      "trace_id": "0a065eaa6fd916244349927a4e1381c6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 442,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267077379064690",
+      "trace_id": "64948d6fe7a4159b40b9a630a6096709",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4486,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267077631372672",
+      "trace_id": "bef75bf8fed7f0e78d8bced7b9fc04d2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7377,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267077652533035",
+      "trace_id": "fcf8504849cdffd6490c73c709fd83f0",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9844,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267077938011178",
+      "trace_id": "4ccbe3680e21c47119c528ef22310d23",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3087,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267078076701455",
+      "trace_id": "464d4700618085a9c4034aedfd4c1f76",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2750,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267078366350720",
+      "trace_id": "be601f3303b87abf64713fa4e5e8f64a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7391,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267078373806258",
+      "trace_id": "bf76621714b53ef266c567d063e83977",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7503,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267078384231873",
+      "trace_id": "302b87be67680f887fedacb238bc6d4d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1867,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267078877852326",
+      "trace_id": "63d1228affa527eca5743441c01d9b66",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4477,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267078897024134",
+      "trace_id": "8856e910a769f17e4363f26caff86c3e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5563,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267078928483377",
+      "trace_id": "ff1443dfd6a47b2760fb33ffa179c6a6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 10150,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079050443771",
+      "trace_id": "8c97dd9ec861f15ed2504904f3e05dcb",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5873,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079072357163",
+      "trace_id": "31cbf6251de1b81bd842cf5320c41d40",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2009,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079493527531",
+      "trace_id": "edbeee1ddc44a8b3bffb8a3ab062def0",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9321,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079493692041",
+      "trace_id": "d841277925315795c5d1c7e4290d3a67",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8497,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079513280959",
+      "trace_id": "ab0e9e30217e5119e6df84df28590026",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6780,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079556500724",
+      "trace_id": "dc5cfc8935af555aab90fa34822a6464",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8757,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079592656421",
+      "trace_id": "271df6c2d469952509b8230202b40e64",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1565,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079605144620",
+      "trace_id": "df92b17af2ae96eb93fc3e2f90d00d53",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8809,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079668304885",
+      "trace_id": "2f3c978d76b941471cc742b164c3c900",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1853,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079792762524",
+      "trace_id": "ccd19ba1d2e3a9e6b3301e26a91d94dc",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8132,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079821485868",
+      "trace_id": "26558573fe9bdad4f6e2c8a2e334a1b7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1588,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079843056860",
+      "trace_id": "5bb4fda04cfdbb76d05d8e1a34c1585b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3823,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079973853034",
+      "trace_id": "c6f94b0bebde3a2c39f0e67c1fa5e153",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7980,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267079988803316",
+      "trace_id": "833bc52e86079c175f8eebcf60392706",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5531,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267080005719402",
+      "trace_id": "b0348b6baf9b88bf6b60d52481f69d7b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6910,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267080041814793",
+      "trace_id": "9e3c482a0cfc2a5f59091c93ec2d94a6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6378,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267080042299091",
+      "trace_id": "5dfddcd3c92d6300f7a1c63527dae980",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4025,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267080149543378",
+      "trace_id": "f1ead78bdb3e491ac43b7d5c02628c97",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9362,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267080745112180",
+      "trace_id": "f5a8a5104e6cabf9a3d97186dc7354e9",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9458,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081032822585",
+      "trace_id": "d4aaf6163e2e4d07925fbb4c2f458227",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8379,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081060693435",
+      "trace_id": "1fc37b79e20a2ade33173421868c2dcc",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1212,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081162694518",
+      "trace_id": "dcd4b40666a89c801a15a28551fc438f",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8692,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081686048344",
+      "trace_id": "4f5fd97d335a91177f853f5f2072e8bd",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3210,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081792949220",
+      "trace_id": "3dc6ca6a1e47bfbeec61ccc9122e58c2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2297,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081885479298",
+      "trace_id": "70c754d4a510bc7d7faa29eafc6f399c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4797,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081924549997",
+      "trace_id": "dc0800c4d602267c1287b40872e3510e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8559,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081965034228",
+      "trace_id": "aed5d8daaae400851e0e985355b798dc",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6819,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267081965311389",
+      "trace_id": "481294ff620ddba15f12712830ac257a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2785,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267082000088648",
+      "trace_id": "cae775ae7ea3aeec6dc311c446469491",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7987,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267082340380399",
+      "trace_id": "a9fd1e947163f40f6a1b77623adbb534",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6753,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267082509005323",
+      "trace_id": "56e1ca5b13187efe7dde3ac71d9c9c93",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3529,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267082519726997",
+      "trace_id": "d7bf9de871d89480d9d57259c06eced6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8504,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267082558338799",
+      "trace_id": "7b734a27e0d810e5b3e55dc499d1a3ef",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5211,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267082649247337",
+      "trace_id": "a5cd4ac1842f4d29902b0bbf71ae148d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6615,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267083352849094",
+      "trace_id": "37ece972b9da9b0a7b8bd1edae3dee97",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2105,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267083989411344",
+      "trace_id": "9cabcb28c121b50dcc289859603576f4",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6193,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084101048341",
+      "trace_id": "dc189913fb715edde44ee3e4f120b288",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8546,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084155137152",
+      "trace_id": "281e33381f704ef7938b6a118319ade0",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1712,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084303497482",
+      "trace_id": "0fd482efa83c202b1fb769ef89b5fa06",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 586,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084444724697",
+      "trace_id": "25ca6686e3b6721b16dcd0f7ea02ac66",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1581,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084482175758",
+      "trace_id": "097e49f25f83160e4c68fe0f3633b98a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 453,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084497695045",
+      "trace_id": "a41daa6db6de3d4fe87f3a8109a9542b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6581,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084547398553",
+      "trace_id": "c3ef750ae9c76b4b2bf36bd04dad419e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7643,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084680390254",
+      "trace_id": "9a6ea0750f8e05670113fe6bf8f9c1a5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6186,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084883286280",
+      "trace_id": "5215c77b65d52df064f3d738329cc925",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3238,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267084894902102",
+      "trace_id": "9572fdb60ee70a3f6b5cfd971abc108d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6004,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267085015368023",
+      "trace_id": "dcc755f9e5ca53d2657500fca8f9a2f5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8750,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267085063726976",
+      "trace_id": "6d3266462aaa9011f01fe58985f3f4da",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4676,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267085299182647",
+      "trace_id": "594ddaf96b3654fe1108dec3a9f90a68",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3538,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267085602484115",
+      "trace_id": "5b815c99d5261d1c53a4631c3e64e401",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3720,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267085630223894",
+      "trace_id": "8da1c1b2d8c974e5c124f2c33699be46",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5928,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086079997189",
+      "trace_id": "29664cde5e558bba6cdc7bbaa6001441",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1705,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086101667619",
+      "trace_id": "eaeef3251690d6c708ceb380f48c7a0e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9125,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086154027919",
+      "trace_id": "996ab33982866688301a54913fc6e625",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6103,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086416370629",
+      "trace_id": "ef6976469297b5a9491ba7ce54d5b437",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9310,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086554342315",
+      "trace_id": "fac62ddde9ef7968e705b6756bdec8b1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9823,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086921667262",
+      "trace_id": "f79fd11926ec7f4500d8aeea4c4a3a0d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9597,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086990020161",
+      "trace_id": "4363cc32e0c24e13d24a1dba70ba6b92",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2722,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267086990059524",
+      "trace_id": "3b3f6eea237f1541ef4f651e3ab6e5d8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2274,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267087009456924",
+      "trace_id": "6325a731bab0ca0135ae7e0033e2f64f",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4445,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267087065078237",
+      "trace_id": "b3b72093043a589699e2c3f866f6eb03",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7138,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267087659766127",
+      "trace_id": "eda9908f6c1c24bf165df31290e47507",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9330,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267087726458048",
+      "trace_id": "383ef8d07bb8c869904d1979d1a42a7d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2235,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267088164395016",
+      "trace_id": "91424b9f7a25febe580fae2018d3e8cb",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5935,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267088181878114",
+      "trace_id": "54c8aeb788251d8a606b3ff58498f7fa",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3454,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267088276493274",
+      "trace_id": "c36e96d32c4d7f0ad897c6052d4ce145",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7629,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267088519742112",
+      "trace_id": "9fb08b98740c9c5662e7314be9b38329",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6533,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267088639701058",
+      "trace_id": "f7bcb0025d34db2f23e83115f5e7688c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9611,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267088947575801",
+      "trace_id": "3126591ed81a7fcdb67ad54b123ca607",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1988,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267089451738883",
+      "trace_id": "06c9df0c364fcab9b5ffdf4da774861c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 109,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267089451826969",
+      "trace_id": "76eb4ab6c97eac1e59d71114608b091b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4913,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267089471628159",
+      "trace_id": "72af33401af196146105b6535d7eae57",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4783,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267089564888727",
+      "trace_id": "f5046c6fe7e8968d80cfb031df9218b7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9476,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267089951913888",
+      "trace_id": "c555e725b79ad45993ac60bc91a5c45b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7845,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267090186889687",
+      "trace_id": "097fcd78bbbfe85d8f0fc4885479542b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 435,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267090340008719",
+      "trace_id": "3d1222539994670dd388891e39ba0763",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2418,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267090451906254",
+      "trace_id": "1b84578522bc1cc749727b069b3122a3",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1201,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267090608492625",
+      "trace_id": "dda26c83e232ec4c5ac0651483169379",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8764,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267090825842916",
+      "trace_id": "ad3256e2548981bbcfab8ca32e242097",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6867,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267090843121627",
+      "trace_id": "cd8d63206d657b8545ee41a9f5f68eaa",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8173,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267091006839713",
+      "trace_id": "eba6e4f40da8120b07e5e731d09d6086",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9130,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267091223162837",
+      "trace_id": "5574ecdc2b6547a567e5e7f5f7963d3e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3333,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267091856047317",
+      "trace_id": "d4ab36900e72e99edb69cb3f61195021",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8368,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267091866717097",
+      "trace_id": "6e7e03ee2d5b2b808e25d92052b69b0b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4758,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267091866749844",
+      "trace_id": "8d9a1601e924c986a49699126ed41aa6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5894,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092386088212",
+      "trace_id": "072984db8d6b65969c9670e7cf58c373",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 198,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092473784434",
+      "trace_id": "ba23880534c2c14f7d1219d3fb97c6c9",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7145,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092734945918",
+      "trace_id": "91d66f453097af4e9d01c1c7648c64fe",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5942,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092752356941",
+      "trace_id": "935cd26c0f625b9a6d7028857c2dfca0",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5969,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092753483926",
+      "trace_id": "2e7f8f00e088d79c582e7c19bd506336",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1860,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092819462742",
+      "trace_id": "5eaf10b091b988ad9d5a803b2589d950",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4333,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092851806444",
+      "trace_id": "274eb1bcb86300819ffe80263439dce3",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1684,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267092861138287",
+      "trace_id": "7bfd245b9e94bc39a2ce5f0c602aaafd",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5295,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093133770632",
+      "trace_id": "4542c3eef29ff68699dbf89262077a6c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2736,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093205323649",
+      "trace_id": "30c2f8f07808c62bfa94935a2bdd21ac",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1885,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093381701371",
+      "trace_id": "8ab0c05007680601319cd0d08fce6aa5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5866,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093400053827",
+      "trace_id": "a95d64a64d51b62aeda7865978527e0d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6640,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093463162031",
+      "trace_id": "2b63b27719eefed3ca9d1d16160c101a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1719,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093531055742",
+      "trace_id": "7e24a98c519a8f8504890b9b82b32fd5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5218,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093840937488",
+      "trace_id": "08be0f8f8a1e30d03197f6ae5500a227",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 346,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267093857549393",
+      "trace_id": "511117ab9bacd3bff147efa037df04f8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3231,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267094450498521",
+      "trace_id": "e099127d5d09993da08e3666bae588a6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8841,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267094830469047",
+      "trace_id": "66e6238daa65c3d21d4a4bd7f3fa640d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4651,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267094918946678",
+      "trace_id": "bf179e0b9868101823c457cf77fdc018",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7384,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095011028092",
+      "trace_id": "fcfa55d91c5279c4bcd6057148824f13",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9858,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095276964633",
+      "trace_id": "a0efcfa83580fb1b6abdc55dc4c2e70e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6558,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095377249420",
+      "trace_id": "b97a6201f0f69858d544f8b362383277",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7161,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095442280604",
+      "trace_id": "d7e32ca1bf2cf9fafbbeddbfde4c0134",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8513,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095462211333",
+      "trace_id": "fcc6f1b1bda7850965ec2af1788e278c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9851,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095466865336",
+      "trace_id": "69841b15c2db5760671bf8e0ed1dbb3d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4617,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095506216426",
+      "trace_id": "0b2812f7aec9c3bbc9d6f45cab479255",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 572,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095574957809",
+      "trace_id": "0dd8710816f44112eafc7d2f8de65af3",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 579,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095698105482",
+      "trace_id": "46fd99cc6d39093f9b31ff64769f898e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2729,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267095972099162",
+      "trace_id": "be2c8bc0aabdad8905f857746e8538b9",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7352,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267096053042059",
+      "trace_id": "e51cb2ee1620335aabb1f52a6e86b5d6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9014,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267096079064919",
+      "trace_id": "c357c70f02b90d78a28d699ce14aaa00",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7608,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267096103037389",
+      "trace_id": "6b956348c845e92ecba806c5ba49c091",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4683,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267096343378793",
+      "trace_id": "b3652d484a9b80502e7f74db9e364de6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6956,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267096358662778",
+      "trace_id": "88fa8c4a2e2c25531947dbf6fa98040e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5756,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267096650522548",
+      "trace_id": "3678ef8d1821b5dc61603420a2154d48",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2114,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267096910632795",
+      "trace_id": "78c112b74dbde359e21c63b9d279d0a7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5052,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267097172320924",
+      "trace_id": "df590b5df9bec1a19ec9d3a9132084c6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8771,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267097193105571",
+      "trace_id": "94aac78df1bd717fcf6d98186621893c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5997,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267097224092476",
+      "trace_id": "c16386d5b22b4cf99ef0eb342bce5512",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7636,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267097236975604",
+      "trace_id": "ceb17c8126c9ac423dd544087adb5af2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8187,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267097713186450",
+      "trace_id": "3a109665d4bf21466fa47156b9e33744",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2228,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267097885817341",
+      "trace_id": "8ce9cb6289603b55200a924f347f0028",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5859,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267098085994370",
+      "trace_id": "d4bdb872ec9db40ab97945062ad89175",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8361,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267098086140842",
+      "trace_id": "ec59965310bdd8ae920a9899c5b88271",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9355,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267098319508961",
+      "trace_id": "c59c2958fc5a534efef2f7ef8027feb2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7822,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267098341399626",
+      "trace_id": "987972025c2502ca7d8a53a448a61bd1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6179,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267098438338098",
+      "trace_id": "81613889767edebab55e9f2a0399bd25",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5428,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267098574057608",
+      "trace_id": "2b7aaccf84a98fe4782401c191d6c7b9",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1821,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267098715699582",
+      "trace_id": "addd8973fd665208439c9d5381f58287",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6826,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267099361883681",
+      "trace_id": "c23bd73b87dc63c24d94d421d081f4df",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7615,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267099452752384",
+      "trace_id": "850b67ed932f57138f50d77321f26973",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5552,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267099504680387",
+      "trace_id": "cbc6e7f2da7bdd40c7f74869b3ee2e45",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8000,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267099997696702",
+      "trace_id": "277e814eb9c31bacaf4b6c54ec777a41",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1698,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100105590545",
+      "trace_id": "ae75fb1da11f68ee6afce31386ab3696",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6835,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100173838885",
+      "trace_id": "62dbd5ff4167dbd436685c41fa4dbfa0",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4429,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100225023037",
+      "trace_id": "ae39c7863e6c5bc00e053653c73fad5e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6860,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100308892498",
+      "trace_id": "2a7056b52281d28e56e92c87d662d3a5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1691,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100661157514",
+      "trace_id": "91f1887b3ae8b2282f165faace8ee716",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5976,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100682281711",
+      "trace_id": "35b034cfceb85bc8ba39bcc5c3527f01",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1995,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100830652309",
+      "trace_id": "180cf090ac2df03564b5fc3a87e0c261",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 944,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267100940188562",
+      "trace_id": "ac0e1422cea281c78905c29ffc45f78b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6805,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267101245583053",
+      "trace_id": "c109d2d4b5a490ef572cfab9c4995fb5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7542,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267101250733040",
+      "trace_id": "5a98813dd4f82bc6026bfc28fe82fbfa",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3686,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267101850477130",
+      "trace_id": "24a22570849395993bb511bac1b24023",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1540,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267101976229676",
+      "trace_id": "bad699c374f4f4454b76855fec54765a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7261,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267102459214614",
+      "trace_id": "24118ce52aca30d2970bb399cfdfabae",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1531,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267102782549934",
+      "trace_id": "171b1a1b6193e0518f07f5045906c098",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 729,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267102901291576",
+      "trace_id": "c976ae114fdab2aed0e285aab90d0de7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7877,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267102955126283",
+      "trace_id": "dc72635230924c8eaa858869094d7822",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8743,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267102964746961",
+      "trace_id": "81d2db9fd6642d5031d84c27fb338d3d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5435,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267102974269661",
+      "trace_id": "07669d5f67ecb24369bf0d9da93226d4",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 205,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267103022515110",
+      "trace_id": "7b098ec53537f8f1774ce1c210d663ad",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5175,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267103143361147",
+      "trace_id": "6a0f14f4e6bd19c1e538d41a6ff03889",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4581,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267103192674774",
+      "trace_id": "912c7ce10f9c955f04fefcb0c70c6c31",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5887,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267103468434251",
+      "trace_id": "01dca8c7a9e98e211cf22939c19372f6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 70,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267103982407946",
+      "trace_id": "cd3160306627d533656b69a8f02ec2b1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8139,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267103982410274",
+      "trace_id": "a16e908b5df50c42f73d4f09242cfac2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6524,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267104294876521",
+      "trace_id": "233c44fe80b42e8b80c1d4d31cfd65c9",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1457,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267104476735766",
+      "trace_id": "fabc3e4740b0be3bf4549dcc421f8e2c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9830,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267104580325235",
+      "trace_id": "ffd3c1b1bc9a26fb536752f0febd83ba",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 10255,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267104811897874",
+      "trace_id": "336b6f6eb6c768b03919636354cfb599",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2002,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267104837248588",
+      "trace_id": "0257ce64417266243bd99a72688ccfa5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 84,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267104876075162",
+      "trace_id": "3a498311d1577ecd95f50b8a5253e0da",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2288,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267105006667724",
+      "trace_id": "b1dd8c98b690a472fa0b1e28903bf4bc",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6876,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267105169887555",
+      "trace_id": "303ec297f908015d4ea999a48129aa7e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1878,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267105599689508",
+      "trace_id": "4b04523279be1bea87f97ef3c9cf4151",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2799,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267105816925420",
+      "trace_id": "56f7819b1a05f622e0d05b111f6029e5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3497,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267105889682317",
+      "trace_id": "7a1a213aae144cc8bbf47be694a61f0f",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4961,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267106286183010",
+      "trace_id": "3e861f094ded047afbbe997b4b48cd49",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2404,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267106307211658",
+      "trace_id": "b3dabc36745ab4c23d3fb21f1a6b6acd",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7035,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267106328520007",
+      "trace_id": "4691f2ae245dc64059c47f30ad240016",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2757,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267106349993711",
+      "trace_id": "f67d76428e2eff9d52f325ee4077c074",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9576,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267106948398501",
+      "trace_id": "4f15971ba1affbc24d429306acedef11",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3203,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107269817859",
+      "trace_id": "02317391dce37250db625719ce0411bd",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 77,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107274018911",
+      "trace_id": "6c98616649eccac628fae39f5f00e1fc",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4701,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107292046458",
+      "trace_id": "462679c7cd145d4b31a541d82d9f532d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2743,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107313929221",
+      "trace_id": "0e991e19928dc0dee555cf9f7e2caec5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 474,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107336973376",
+      "trace_id": "cf3a9b7873c038d534c2df82bc0fab47",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8148,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107681492964",
+      "trace_id": "143ad2338bb6fe91b7869352a934ba7a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 715,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107884201403",
+      "trace_id": "dc94283e1eae48eb4a91c9d3934c1fe5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8673,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267107959903684",
+      "trace_id": "4704d0acb080865a75896bf0a5bf090a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2792,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267108378617931",
+      "trace_id": "bab6f1a501691f26446c5539622515f6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7254,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267108390540566",
+      "trace_id": "bf5a4dc115ae114734d7735cdc3beba3",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7528,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267108905814610",
+      "trace_id": "57f52cc7a54c4ccffb07696651149344",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3470,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109137304807",
+      "trace_id": "05d4c57dcf0f61da7313969e9164d249",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 98,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109158334524",
+      "trace_id": "13be40022e8d119884667e5b216698e6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 615,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109176504358",
+      "trace_id": "b82dd68f801dbd540413e9e40d10d2eb",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7186,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109211835990",
+      "trace_id": "f694e160eae3d24cfa64463856e99031",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9583,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109279468928",
+      "trace_id": "493ab4448a13db9819ab3acbff12773e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2895,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109423277856",
+      "trace_id": "65e322d6fb09261a018809ff561a8a5d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4590,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109547153756",
+      "trace_id": "7a2bd54f22f799a697d2d6bf4f732242",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5166,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267109613842627",
+      "trace_id": "22db69a4eaf1ab178a4a091ac031bcc4",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1319,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267110245749755",
+      "trace_id": "385d1a7169da4ab3c45db551811ede35",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2249,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267110886156100",
+      "trace_id": "a5a431b633a9da8e67a7a81a0cff8520",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6565,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111038665902",
+      "trace_id": "a47b70f5ba2aef75c531c2cd3db6be1f",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6606,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111075709648",
+      "trace_id": "4b6de81c86ee2884beddc29fd7d0f36a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3080,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111120380472",
+      "trace_id": "fc3ed1415aa59285c24d9ea1a5494ce8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9837,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111151092396",
+      "trace_id": "4766fbb464a6c33a20f298a6ffad4deb",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2764,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111409946211",
+      "trace_id": "633a1af4121683d5ef7947ab23667caf",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4530,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111579264123",
+      "trace_id": "587eed510659c372e25eef684c58e77b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3563,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111596885811",
+      "trace_id": "5d7bdf2be0f8015d283586300722aa70",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4000,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267111758605690",
+      "trace_id": "499722b9e8cfb4a86145b1f2ee08cb0b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2806,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112173249097",
+      "trace_id": "179076a37647e10bc62d9b1c457245e5",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 722,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112245207253",
+      "trace_id": "b9ad1006959c179c061d026dbfa27dc3",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7195,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112445930827",
+      "trace_id": "07580e453e3a64c6f067668e15ce1374",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 214,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112534592220",
+      "trace_id": "9b502ce479daa695fb11fe2d013ba456",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6200,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112553040220",
+      "trace_id": "c09da64fff1c5a76f47453323dfab3be",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7601,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112674271952",
+      "trace_id": "e59887a72ff7a125cdd2d9b5819f27df",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9073,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112717221994",
+      "trace_id": "036cf3fe7230933c2c19fd8b4404c7da",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 19,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112941703134",
+      "trace_id": "f2e489167982514c6d790d25f07d8aaf",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9451,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267112953084633",
+      "trace_id": "54e6ab691ffd7050f3b6500046b96c82",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3365,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113116663697",
+      "trace_id": "5de170edd751be446c207711632ee6d4",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4133,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113166710529",
+      "trace_id": "e51414afa130f9cf84b9f5320d30328c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9039,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113178182442",
+      "trace_id": "a6d597cb327fdcf10f112b2aca0290b8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6726,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113196084972",
+      "trace_id": "5d7fa05caadabde28f21d5086c70f340",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4032,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113414540416",
+      "trace_id": "a7389b0b36deb64177972335121880fd",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6737,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113437452847",
+      "trace_id": "4d2860380ce05ef761f183c67c319949",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2909,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113460485908",
+      "trace_id": "a158cf99b9bec9f2197ad6ccd6328ec1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6508,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113880360681",
+      "trace_id": "d6a9a1340ad6009ae0cfaa6fa2a6c7f2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8486,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113897346309",
+      "trace_id": "3dc8efa328918c8bf8fe6a6280c07ca7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2411,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267113914750952",
+      "trace_id": "30ecd6a203f9c8cad9b46a7e26feed81",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1899,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267114079706209",
+      "trace_id": "d50f686e74ec567b8ed7f1941a21f07b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8390,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267114079761054",
+      "trace_id": "06eaee2ccb165f695727da722661938e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 239,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267114377550639",
+      "trace_id": "9dde02bf371ef37ff83c8c75f7a81150",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6397,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267114508959527",
+      "trace_id": "f707d3d712c8250079dc5ab9515a210f",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9590,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267114625286864",
+      "trace_id": "3851ca633cfc8a01e6e8efcbbd4a1712",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2256,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267114790260878",
+      "trace_id": "47bfc88310d4892f0670be91c3d88cf8",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2778,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267115155379042",
+      "trace_id": "185ef6edab267827d6e4d15abef1672a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 832,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267115442394581",
+      "trace_id": "10e2b13ab93019fe35abbc97b50b929b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 600,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267115470443939",
+      "trace_id": "debe0708c66a092651f41e5e31fede52",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8778,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267115484589157",
+      "trace_id": "1524576c397ee9640dee3cc97856b690",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 736,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267115577454305",
+      "trace_id": "cdbdbe8b37b9f439b4df62b2130dc3a2",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8180,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267115823157712",
+      "trace_id": "58b8a3711b0b668364d50f4da6d42bbf",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3679,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267115847073363",
+      "trace_id": "a2639b0e1a9510065d168804f6ae6f4b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6501,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267116592309470",
+      "trace_id": "e1614daf495fbca27d64f1ddd65cb321",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8834,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267116818136845",
+      "trace_id": "d53a08c1522083a713fc903627a0f664",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8479,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267116852868017",
+      "trace_id": "38fb58271bfdcf0ba7150ceb0ac69343",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2242,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267116939213072",
+      "trace_id": "0749a7cf412731ca4b3d8313a11363da",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 246,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267117451637663",
+      "trace_id": "f8a644fbafce8509ece285780596606c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9618,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267117663359564",
+      "trace_id": "0a804e887b34237ed21cd4849bfb3b98",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 467,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267117696672234",
+      "trace_id": "00434254a6708f091a51a1e5147244f1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 0,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267117797913680",
+      "trace_id": "21073ac74e22916e29fc3cb28505e501",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1432,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267117926997553",
+      "trace_id": "173bbd9469e528af947f5b9fc0f3a299",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 743,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267117936684339",
+      "trace_id": "fd6bcaf55cbc1fc1e52225669258e4ad",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9954,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267118404586397",
+      "trace_id": "b2221f0d23ccae44be892cdd20fbd3b4",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6949,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267118452543946",
+      "trace_id": "c50129e74385332b5841be5856e4e22b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7870,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267119004777891",
+      "trace_id": "ddbd6368960e8791c23db15c4d13a352",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8785,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267119079348172",
+      "trace_id": "5685a6df6a69bec584d359b02b2a5c92",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3461,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267119093187121",
+      "trace_id": "daa0f87cb4ed0937d2984cc117a75758",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8666,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267119293919590",
+      "trace_id": "6c0982d8b6198cf8cf2a0edb0d697c95",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4690,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267119774515830",
+      "trace_id": "67a727f8f5326f9347c52b2d79aa05ef",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4642,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120084359960",
+      "trace_id": "49e2ea4c88829dd4f49c43475a63c65b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2902,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120084392649",
+      "trace_id": "622251f7f3218ddcc41e83b8ec227887",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4422,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120179738710",
+      "trace_id": "85dcf88885a9110c1b2851ff99ae9016",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5538,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120211114357",
+      "trace_id": "aee51120faca6a84bc71643476f5b323",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6901,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120232716701",
+      "trace_id": "1405552298f1ef4ef350af0315066581",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 626,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120254086045",
+      "trace_id": "48b4f4cc0bb42b1c269d03617cd29dbe",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2771,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120498797449",
+      "trace_id": "371391dacd93c2549706710a24a844e9",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2221,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120498816672",
+      "trace_id": "4fae903cd92ff71a3976bd318d54665d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3096,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120518863104",
+      "trace_id": "7b52bd61e5f88bc51e03f19c546ef139",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5159,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120755389223",
+      "trace_id": "2d65a3ec71e542515af428db3543c532",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1726,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120804029980",
+      "trace_id": "0997a1e2424b487a8c10cbe7b2917e96",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 460,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267120915377447",
+      "trace_id": "95be0826da70b5a1b12216e445ad3b95",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5985,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267121558381762",
+      "trace_id": "7dfaef3aa03f8a27a727662e024b1148",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5276,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267121573591365",
+      "trace_id": "b4ec4b9413e6236f9f22e5ab98aaa913",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7124,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267121779149742",
+      "trace_id": "256ceba6f2252fbcc5f42dc197046be1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1595,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267121915285594",
+      "trace_id": "c52d5b2cb92743f243045b4e02be5286",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7829,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267121934557273",
+      "trace_id": "fc05e8d2559668a09e37381ac756b736",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9652,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267122040466929",
+      "trace_id": "5ace78e4144f7ebcb6631b373eb3a66e",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3695,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267122380072786",
+      "trace_id": "789336a663c80ad806c7a46172dd42a4",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 4954,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267122380215720",
+      "trace_id": "c6c81241b633ec228b51f5f3d19b2ac7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7973,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267122380221109",
+      "trace_id": "a5e517877a5aaa1a55b4b18667bebca6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6572,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267122416737650",
+      "trace_id": "ad0b5f814b33cc6ccf5654cf9838d88d",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6744,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267122620928432",
+      "trace_id": "5c65771c332906a1297b7cdd34580a83",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3816,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267122968120450",
+      "trace_id": "1b192fbeb75f92267cdc1af64f1ad32c",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1169,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123312138443",
+      "trace_id": "e84725c90379d7a56da0062bc79e6985",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9118,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123340652719",
+      "trace_id": "ffc62429884a46360f5b5243800861e4",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 10248,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123511792794",
+      "trace_id": "9f637bcb63100c4e9db585f52a542aa6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6387,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123692601722",
+      "trace_id": "f366844d0fee73e9ad66803bed0969ed",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9465,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123802845210",
+      "trace_id": "93bef8da495e12acb881bd9890a4d20b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5983,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123896688208",
+      "trace_id": "c3d4ca67dd07e4472b37357360700d74",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7622,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123922321836",
+      "trace_id": "54d182b57aca7452a4dcd9ce8f6d1816",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3358,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267123940754403",
+      "trace_id": "eac286279732a1a54be6846e0143f6f7",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9139,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124029041557",
+      "trace_id": "d148bf10272aef9129c5e2ba97e1c39a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8310,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124050020147",
+      "trace_id": "500b5f3f6bcf3d4c3330cd9981488b23",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 3224,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124073686861",
+      "trace_id": "c029b534812c2748988a5974fc7304cc",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7535,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124092163694",
+      "trace_id": "8ab4db024f90475f57fb827877568904",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5880,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124115548566",
+      "trace_id": "1cca3f3c8f171339e6d72279e79c048a",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1219,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124129565811",
+      "trace_id": "d2305acd5e66688705469a2bd80f4f00",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8209,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124663398343",
+      "trace_id": "b04cb18c0573d38ad628698b900d309b",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 6935,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124676268313",
+      "trace_id": "842892df31ea0a0a4ded9fd968469fe0",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 5545,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267124811486074",
+      "trace_id": "24395eb576d5c3d11f9722fa2aabad6f",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 1476,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267125109279261",
+      "trace_id": "c557b3645c74bda88a57cc99834dd545",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7836,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267125311537437",
+      "trace_id": "f85b3c49cdc5ebc7b008fa7a765619ae",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9627,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267125410480274",
+      "trace_id": "e52f050ad5913b492fdba1ecc143ee38",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 9082,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267125745888380",
+      "trace_id": "3acc23cb2079c1ad69f455a3ef91bb14",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 2263,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267125764717910",
+      "trace_id": "be22ae2b7fac8db903275618794610e6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7220,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267126445275895",
+      "trace_id": "be43c7d565aa58916923289964f53984",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7398,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267126450039556",
+      "trace_id": "bf24f2f9ce5912ed8a56b9d133139249",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7405,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267126995154061",
+      "trace_id": "c0016ab186bbf8bbfece8513ea269dc6",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7494,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267127000211018",
+      "trace_id": "bbac22a93d69832ffeb6690725ae26f1",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 7229,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661267127033640440",
+      "trace_id": "cadbc34e2cc8f5e2800f2bd628319d74",
+      "csv_file": "15_05_log.csv",
+      "csv_row_index": 8032,
+      "message_pattern": "failed to scan mysql query result",
+      "evidence_status": "candidate_unverified"
+    }
+  ]
+}

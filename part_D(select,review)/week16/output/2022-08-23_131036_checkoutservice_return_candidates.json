@@ -1,0 +1,165 @@
+{
+  "incident_id": "2022-08-23_131036_checkoutservice_return",
+  "incident": {
+    "inject_time": "2022-08-23 13:10:36",
+    "inject_timestamp": "1661260236",
+    "inject_pod": "checkoutservice-578fcf4766-9csqn",
+    "inject_type": "return"
+  },
+  "investigation_window_seconds": 60,
+  "searched_csv_files": [
+    "13_10_log.csv",
+    "13_11_log.csv",
+    "13_12_log.csv"
+  ],
+  "evidence_status": "candidate_unverified",
+  "evidence_rule": "checkoutservice return charge-card ERROR pattern",
+  "candidate_count": 18,
+  "trace_count": 18,
+  "evidence_candidates": [
+    {
+      "timestamp_ns": "1661260244138884066",
+      "trace_id": "0eb1db9263cdd926c9da3fa39ec8b092",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 1644,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260245132388262",
+      "trace_id": "f7937fd4c23b5dc752bedd38f6d331ed",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 23956,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260253303766514",
+      "trace_id": "ef30152b48d0f909a314891ed3a2d463",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 22954,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260258888334847",
+      "trace_id": "d750d4f912e3714f7fbdd14a07b64a6f",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 20524,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260259119645893",
+      "trace_id": "a80cc1ca73e3789570829605ed0593b8",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 16392,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260260010222999",
+      "trace_id": "30451cadeb2150892efa7503b5caf18b",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 4378,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260264609298348",
+      "trace_id": "ba8e46bac3b0516ef49868da4bf7e405",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 17929,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260265118274886",
+      "trace_id": "c5fa4c28fc0c1ed9d67b3a7e25164667",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 19194,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260266203921465",
+      "trace_id": "deda8cfb382b8548781c43e2773cf917",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 21701,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260272426446505",
+      "trace_id": "07c5070d3d15ef0bd1e5dfe6bdcf45c8",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 336,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260278011349582",
+      "trace_id": "948d3477e1c01ac944ecf0fe3ce77447",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 13752,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260278603473795",
+      "trace_id": "0840e445594d3deb0bd0e803b2058834",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 292,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260278701883782",
+      "trace_id": "b544b8599010ffe2a4fba9655ddada99",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 17412,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260279995864426",
+      "trace_id": "2f452fdde8275b4afed5260740e94a1f",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 4266,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260283115313168",
+      "trace_id": "2c3b7991993ba217ab67458349ec9490",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 3879,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260283492260295",
+      "trace_id": "f328ba3ef488375834a852bb188f3e83",
+      "csv_file": "13_11_log.csv",
+      "csv_row_index": 23297,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260291589006106",
+      "trace_id": "eea2492068bee090c8999f7843646484",
+      "csv_file": "13_12_log.csv",
+      "csv_row_index": 23568,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    },
+    {
+      "timestamp_ns": "1661260295012093300",
+      "trace_id": "f921d44c4db02d6ea58816d7d6d37479",
+      "csv_file": "13_12_log.csv",
+      "csv_row_index": 24761,
+      "message_pattern": "Could not charge the card",
+      "evidence_status": "candidate_unverified"
+    }
+  ]
+}
