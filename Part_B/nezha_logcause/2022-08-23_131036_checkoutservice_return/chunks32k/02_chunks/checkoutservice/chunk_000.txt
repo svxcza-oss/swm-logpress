@@ -1,0 +1,590 @@
+-68.472 checkoutservice T0 info Start PlaceOrder user_id="9ac185d6-c2f7-4118-9618-6acde592fada" user_currency="USD"
+-68.471 checkoutservice T0 info Get OrderID d127c3ad-22e4-11ed-846e-c22143dd2699
+-68.471 checkoutservice T0 info Start prepare order of user 9ac185d6-c2f7-4118-9618-6acde592fada
+-68.471 checkoutservice T0 info Query cart of user 9ac185d6-c2f7-4118-9618-6acde592fada
+-68.464 checkoutservice T0 info Get user 9ac185d6-c2f7-4118-9618-6acde592fada cart items:<product_id:"OLJCESPC7Z" quantity:10 > items:<product_id:"L9ECAV7KIM" quantity:5 >
+-68.464 checkoutservice T0 info Start query cost of products [product_id:"OLJCESPC7Z" quantity:10  product_id:"L9ECAV7KIM" quantity:5 ]
+-68.457 checkoutservice T0 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to USD
+-68.410 checkoutservice T0 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to USD successfully
+-68.405 checkoutservice T0 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to USD
+-68.316 checkoutservice T0 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to USD successfully
+-68.316 checkoutservice T0 info Query cost of products [product_id:"OLJCESPC7Z" quantity:10  product_id:"L9ECAV7KIM" quantity:5 ] succefully
+-68.316 checkoutservice T0 info Quote shipping with items [product_id:"OLJCESPC7Z" quantity:10  product_id:"L9ECAV7KIM" quantity:5 ]
+-68.309 checkoutservice T0 info Get shipping cost currency_code:"USD" units:96
+-68.309 checkoutservice T0 info Start convert currency from currency_code:"USD" units:96  to USD
+-67.915 checkoutservice T0 info Convert currency from currency_code:"USD" units:96  to USD successfully
+-67.915 checkoutservice T0 info Prepare order of user 9ac185d6-c2f7-4118-9618-6acde592fada successfully
+-67.915 checkoutservice T0 info Start charge card
+-67.908 checkoutservice T0 info Charge successfully
+-67.908 checkoutservice T0 info Payment went through (transaction_id: 83d3de49-2533-4136-8d65-b98e1c66a770)
+-67.908 checkoutservice T0 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-67.901 checkoutservice T0 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-67.901 checkoutservice T0 info Start empty the cart of user 9ac185d6-c2f7-4118-9618-6acde592fada
+-67.894 checkoutservice T0 info Empty the cart of user 9ac185d6-c2f7-4118-9618-6acde592fada successfully
+-67.894 checkoutservice T0 info Start send Order Confirmation to email someone@example.com
+-67.888 checkoutservice T0 info Order confirmation email sent to "someone@example.com"
+-67.888 checkoutservice T0 info PlaceOrder user_id="9ac185d6-c2f7-4118-9618-6acde592fada" user_currency="USD" successfully
+-61.165 checkoutservice T1 info Start PlaceOrder user_id="f2e1f46e-6dc0-427a-92c3-99aa0b51efb5" user_currency="EUR"
+-61.165 checkoutservice T1 info Get OrderID d5829dbd-22e4-11ed-846e-c22143dd2699
+-61.165 checkoutservice T1 info Start prepare order of user f2e1f46e-6dc0-427a-92c3-99aa0b51efb5
+-61.165 checkoutservice T1 info Query cart of user f2e1f46e-6dc0-427a-92c3-99aa0b51efb5
+-61.155 checkoutservice T1 info Get user f2e1f46e-6dc0-427a-92c3-99aa0b51efb5 cart items:<product_id:"OLJCESPC7Z" quantity:4 > items:<product_id:"LS4PSXUNUM" quantity:5 > items:<product_id:"1YMWWN1N4O" quantity:3 > items:<product_id:"2ZYFJ3GM2N" quantity:2 > items:<product_id:"0PUK6V6EV0" quantity:4 >
+-61.155 checkoutservice T1 info Start query cost of products [product_id:"OLJCESPC7Z" quantity:4  product_id:"LS4PSXUNUM" quantity:5  product_id:"1YMWWN1N4O" quantity:3  product_id:"2ZYFJ3GM2N" quantity:2  product_id:"0PUK6V6EV0" quantity:4 ]
+-61.145 checkoutservice T1 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to EUR
+-61.136 checkoutservice T1 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to EUR successfully
+-61.130 checkoutservice T1 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to EUR
+-61.124 checkoutservice T1 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to EUR successfully
+-61.119 checkoutservice T1 info Start convert currency from currency_code:"USD" units:124  to EUR
+-61.114 checkoutservice T1 info Convert currency from currency_code:"USD" units:124  to EUR successfully
+-61.110 checkoutservice T1 info Start convert currency from currency_code:"USD" units:2245  to EUR
+-61.105 checkoutservice T1 info Convert currency from currency_code:"USD" units:2245  to EUR successfully
+-61.100 checkoutservice T1 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to EUR
+-61.095 checkoutservice T1 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to EUR successfully
+-61.095 checkoutservice T1 info Query cost of products [product_id:"OLJCESPC7Z" quantity:4  product_id:"LS4PSXUNUM" quantity:5  product_id:"1YMWWN1N4O" quantity:3  product_id:"2ZYFJ3GM2N" quantity:2  product_id:"0PUK6V6EV0" quantity:4 ] succefully
+-61.095 checkoutservice T1 info Quote shipping with items [product_id:"OLJCESPC7Z" quantity:4  product_id:"LS4PSXUNUM" quantity:5  product_id:"1YMWWN1N4O" quantity:3  product_id:"2ZYFJ3GM2N" quantity:2  product_id:"0PUK6V6EV0" quantity:4 ]
+-61.086 checkoutservice T1 info Get shipping cost currency_code:"USD" units:174 nanos:580000000
+-61.086 checkoutservice T1 info Start convert currency from currency_code:"USD" units:174 nanos:580000000  to EUR
+-61.082 checkoutservice T1 info Convert currency from currency_code:"USD" units:174 nanos:580000000  to EUR successfully
+-61.082 checkoutservice T1 info Prepare order of user f2e1f46e-6dc0-427a-92c3-99aa0b51efb5 successfully
+-61.082 checkoutservice T1 info Start charge card
+-61.072 checkoutservice T1 info Charge successfully
+-61.072 checkoutservice T1 info Payment went through (transaction_id: 508ebc8b-6aac-4d66-ac3e-dc33b4f381b5)
+-61.072 checkoutservice T1 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-61.066 checkoutservice T1 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-61.066 checkoutservice T1 info Start empty the cart of user f2e1f46e-6dc0-427a-92c3-99aa0b51efb5
+-61.013 checkoutservice T1 info Empty the cart of user f2e1f46e-6dc0-427a-92c3-99aa0b51efb5 successfully
+-61.013 checkoutservice T1 info Start send Order Confirmation to email someone@example.com
+-61.004 checkoutservice T1 info Order confirmation email sent to "someone@example.com"
+-61.004 checkoutservice T1 info PlaceOrder user_id="f2e1f46e-6dc0-427a-92c3-99aa0b51efb5" user_currency="EUR" successfully
+-47.771 checkoutservice T2 info Start PlaceOrder user_id="a5df2f22-43ac-4006-a284-77f6beb30eac" user_currency="USD"
+-47.771 checkoutservice T2 info Get OrderID dd7e6a43-22e4-11ed-846e-c22143dd2699
+-47.771 checkoutservice T2 info Start prepare order of user a5df2f22-43ac-4006-a284-77f6beb30eac
+-47.771 checkoutservice T2 info Query cart of user a5df2f22-43ac-4006-a284-77f6beb30eac
+-47.762 checkoutservice T2 info Get user a5df2f22-43ac-4006-a284-77f6beb30eac cart items:<product_id:"L9ECAV7KIM" quantity:2 >
+-47.761 checkoutservice T2 info Start query cost of products [product_id:"L9ECAV7KIM" quantity:2 ]
+-47.752 checkoutservice T2 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to USD
+-47.701 checkoutservice T2 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to USD successfully
+-47.701 checkoutservice T2 info Query cost of products [product_id:"L9ECAV7KIM" quantity:2 ] succefully
+-47.701 checkoutservice T2 info Quote shipping with items [product_id:"L9ECAV7KIM" quantity:2 ]
+-47.693 checkoutservice T2 info Get shipping cost currency_code:"USD" units:6 nanos:650000000
+-47.693 checkoutservice T2 info Start convert currency from currency_code:"USD" units:6 nanos:650000000  to USD
+-47.599 checkoutservice T2 info Convert currency from currency_code:"USD" units:6 nanos:650000000  to USD successfully
+-47.599 checkoutservice T2 info Prepare order of user a5df2f22-43ac-4006-a284-77f6beb30eac successfully
+-47.599 checkoutservice T2 info Start charge card
+-47.589 checkoutservice T2 info Charge successfully
+-47.589 checkoutservice T2 info Payment went through (transaction_id: a73df308-8024-489b-90f4-2d7d433c546a)
+-47.589 checkoutservice T2 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-47.582 checkoutservice T2 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-47.582 checkoutservice T2 info Start empty the cart of user a5df2f22-43ac-4006-a284-77f6beb30eac
+-47.574 checkoutservice T2 info Empty the cart of user a5df2f22-43ac-4006-a284-77f6beb30eac successfully
+-47.574 checkoutservice T2 info Start send Order Confirmation to email someone@example.com
+-47.563 checkoutservice T2 info Order confirmation email sent to "someone@example.com"
+-47.563 checkoutservice T2 info PlaceOrder user_id="a5df2f22-43ac-4006-a284-77f6beb30eac" user_currency="USD" successfully
+-47.391 checkoutservice T3 info Start PlaceOrder user_id="6c1963cb-92ca-4902-b54f-3b8889deeb94" user_currency="CAD"
+-47.391 checkoutservice T3 info Get OrderID ddb855a1-22e4-11ed-846e-c22143dd2699
+-47.391 checkoutservice T3 info Start prepare order of user 6c1963cb-92ca-4902-b54f-3b8889deeb94
+-47.391 checkoutservice T3 info Query cart of user 6c1963cb-92ca-4902-b54f-3b8889deeb94
+-47.383 checkoutservice T3 info Get user 6c1963cb-92ca-4902-b54f-3b8889deeb94 cart items:<product_id:"OLJCESPC7Z" quantity:10 > items:<product_id:"2ZYFJ3GM2N" quantity:1 > items:<product_id:"LS4PSXUNUM" quantity:1 > items:<product_id:"1YMWWN1N4O" quantity:5 >
+-47.383 checkoutservice T3 info Start query cost of products [product_id:"OLJCESPC7Z" quantity:10  product_id:"2ZYFJ3GM2N" quantity:1  product_id:"LS4PSXUNUM" quantity:1  product_id:"1YMWWN1N4O" quantity:5 ]
+-47.376 checkoutservice T3 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to CAD
+-47.299 checkoutservice T3 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to CAD successfully
+-47.293 checkoutservice T3 info Start convert currency from currency_code:"USD" units:2245  to CAD
+-47.212 checkoutservice T3 info Convert currency from currency_code:"USD" units:2245  to CAD successfully
+-47.206 checkoutservice T3 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD
+-47.107 checkoutservice T3 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD successfully
+-47.101 checkoutservice T3 info Start convert currency from currency_code:"USD" units:124  to CAD
+-47.093 checkoutservice T3 info Convert currency from currency_code:"USD" units:124  to CAD successfully
+-47.093 checkoutservice T3 info Query cost of products [product_id:"OLJCESPC7Z" quantity:10  product_id:"2ZYFJ3GM2N" quantity:1  product_id:"LS4PSXUNUM" quantity:1  product_id:"1YMWWN1N4O" quantity:5 ] succefully
+-47.093 checkoutservice T3 info Quote shipping with items [product_id:"OLJCESPC7Z" quantity:10  product_id:"2ZYFJ3GM2N" quantity:1  product_id:"LS4PSXUNUM" quantity:1  product_id:"1YMWWN1N4O" quantity:5 ]
+-47.086 checkoutservice T3 info Get shipping cost currency_code:"USD" units:142 nanos:690000000
+-47.086 checkoutservice T3 info Start convert currency from currency_code:"USD" units:142 nanos:690000000  to CAD
+-47.011 checkoutservice T3 info Convert currency from currency_code:"USD" units:142 nanos:690000000  to CAD successfully
+-47.011 checkoutservice T3 info Prepare order of user 6c1963cb-92ca-4902-b54f-3b8889deeb94 successfully
+-47.011 checkoutservice T3 info Start charge card
+-47.001 checkoutservice T3 info Charge successfully
+-47.001 checkoutservice T3 info Payment went through (transaction_id: e7686183-fcea-44ee-8329-e613a978f27d)
+-47.001 checkoutservice T3 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-46.993 checkoutservice T3 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-46.993 checkoutservice T3 info Start empty the cart of user 6c1963cb-92ca-4902-b54f-3b8889deeb94
+-46.986 checkoutservice T3 info Empty the cart of user 6c1963cb-92ca-4902-b54f-3b8889deeb94 successfully
+-46.985 checkoutservice T3 info Start send Order Confirmation to email someone@example.com
+-46.980 checkoutservice T3 info Order confirmation email sent to "someone@example.com"
+-46.980 checkoutservice T3 info PlaceOrder user_id="6c1963cb-92ca-4902-b54f-3b8889deeb94" user_currency="CAD" successfully
+-46.356 checkoutservice T4 info Start PlaceOrder user_id="eb3551ed-f0bc-43c9-8b32-b07e65edccb4" user_currency="JPY"
+-46.356 checkoutservice T4 info Get OrderID de564dca-22e4-11ed-846e-c22143dd2699
+-46.356 checkoutservice T4 info Start prepare order of user eb3551ed-f0bc-43c9-8b32-b07e65edccb4
+-46.356 checkoutservice T4 info Query cart of user eb3551ed-f0bc-43c9-8b32-b07e65edccb4
+-46.347 checkoutservice T4 info Get user eb3551ed-f0bc-43c9-8b32-b07e65edccb4 cart items:<product_id:"LS4PSXUNUM" quantity:10 > items:<product_id:"2ZYFJ3GM2N" quantity:2 > items:<product_id:"1YMWWN1N4O" quantity:2 >
+-46.347 checkoutservice T4 info Start query cost of products [product_id:"LS4PSXUNUM" quantity:10  product_id:"2ZYFJ3GM2N" quantity:2  product_id:"1YMWWN1N4O" quantity:2 ]
+-46.340 checkoutservice T4 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to JPY
+-46.309 checkoutservice T4 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to JPY successfully
+-46.304 checkoutservice T4 info Start convert currency from currency_code:"USD" units:2245  to JPY
+-46.296 checkoutservice T4 info Convert currency from currency_code:"USD" units:2245  to JPY successfully
+-46.291 checkoutservice T4 info Start convert currency from currency_code:"USD" units:124  to JPY
+-46.286 checkoutservice T4 info Convert currency from currency_code:"USD" units:124  to JPY successfully
+-46.286 checkoutservice T4 info Query cost of products [product_id:"LS4PSXUNUM" quantity:10  product_id:"2ZYFJ3GM2N" quantity:2  product_id:"1YMWWN1N4O" quantity:2 ] succefully
+-46.286 checkoutservice T4 info Quote shipping with items [product_id:"LS4PSXUNUM" quantity:10  product_id:"2ZYFJ3GM2N" quantity:2  product_id:"1YMWWN1N4O" quantity:2 ]
+-46.280 checkoutservice T4 info Get shipping cost currency_code:"USD" units:79 nanos:20000000
+-46.280 checkoutservice T4 info Start convert currency from currency_code:"USD" units:79 nanos:20000000  to JPY
+-46.213 checkoutservice T4 info Convert currency from currency_code:"USD" units:79 nanos:20000000  to JPY successfully
+-46.213 checkoutservice T4 info Prepare order of user eb3551ed-f0bc-43c9-8b32-b07e65edccb4 successfully
+-46.213 checkoutservice T4 info Start charge card
+-46.206 checkoutservice T4 info Charge successfully
+-46.206 checkoutservice T4 info Payment went through (transaction_id: 4d0ebc4b-f6ba-45ad-9f3f-743afce849f1)
+-46.206 checkoutservice T4 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-46.200 checkoutservice T4 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-46.200 checkoutservice T4 info Start empty the cart of user eb3551ed-f0bc-43c9-8b32-b07e65edccb4
+-46.193 checkoutservice T4 info Empty the cart of user eb3551ed-f0bc-43c9-8b32-b07e65edccb4 successfully
+-46.193 checkoutservice T4 info Start send Order Confirmation to email someone@example.com
+-46.187 checkoutservice T4 info Order confirmation email sent to "someone@example.com"
+-46.187 checkoutservice T4 info PlaceOrder user_id="eb3551ed-f0bc-43c9-8b32-b07e65edccb4" user_currency="JPY" successfully
+-43.207 checkoutservice T5 info Start PlaceOrder user_id="c7263a5e-ad33-4673-9f5c-7556447ca3a9" user_currency="CAD"
+-43.207 checkoutservice T5 info Get OrderID e036d7e3-22e4-11ed-846e-c22143dd2699
+-43.207 checkoutservice T5 info Start prepare order of user c7263a5e-ad33-4673-9f5c-7556447ca3a9
+-43.207 checkoutservice T5 info Query cart of user c7263a5e-ad33-4673-9f5c-7556447ca3a9
+-43.198 checkoutservice T5 info Get user c7263a5e-ad33-4673-9f5c-7556447ca3a9 cart items:<product_id:"L9ECAV7KIM" quantity:6 > items:<product_id:"0PUK6V6EV0" quantity:6 > items:<product_id:"OLJCESPC7Z" quantity:2 > items:<product_id:"LS4PSXUNUM" quantity:3 > items:<product_id:"6E92ZMYYFZ" quantity:13 > items:<product_id:"66VCHSJNUP" quantity:6 > items:<product_id:"2ZYFJ3GM2N" quantity:4 >
+-43.198 checkoutservice T5 info Start query cost of products [product_id:"L9ECAV7KIM" quantity:6  product_id:"0PUK6V6EV0" quantity:6  product_id:"OLJCESPC7Z" quantity:2  product_id:"LS4PSXUNUM" quantity:3  product_id:"6E92ZMYYFZ" quantity:13  product_id:"66VCHSJNUP" quantity:6  product_id:"2ZYFJ3GM2N" quantity:4 ]
+-43.154 checkoutservice T5 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to CAD
+-43.105 checkoutservice T5 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to CAD successfully
+-43.055 checkoutservice T5 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to CAD
+-43.048 checkoutservice T5 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to CAD successfully
+-43.041 checkoutservice T5 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to CAD
+-43.009 checkoutservice T5 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to CAD successfully
+-42.955 checkoutservice T5 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD
+-42.905 checkoutservice T5 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD successfully
+-42.898 checkoutservice T5 info Start convert currency from currency_code:"USD" units:12 nanos:300000000  to CAD
+-42.803 checkoutservice T5 info Convert currency from currency_code:"USD" units:12 nanos:300000000  to CAD successfully
+-42.797 checkoutservice T5 info Start convert currency from currency_code:"USD" units:12 nanos:490000000  to CAD
+-42.765 checkoutservice T6 info Start PlaceOrder user_id="89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a" user_currency="EUR"
+-42.765 checkoutservice T6 info Get OrderID e07a35d1-22e4-11ed-846e-c22143dd2699
+-42.765 checkoutservice T6 info Start prepare order of user 89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a
+-42.765 checkoutservice T6 info Query cart of user 89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a
+-42.754 checkoutservice T6 info Get user 89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a cart items:<product_id:"0PUK6V6EV0" quantity:10 > items:<product_id:"2ZYFJ3GM2N" quantity:4 >
+-42.754 checkoutservice T6 info Start query cost of products [product_id:"0PUK6V6EV0" quantity:10  product_id:"2ZYFJ3GM2N" quantity:4 ]
+-42.743 checkoutservice T6 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to EUR
+-42.709 checkoutservice T5 info Convert currency from currency_code:"USD" units:12 nanos:490000000  to CAD successfully
+-42.702 checkoutservice T5 info Start convert currency from currency_code:"USD" units:2245  to CAD
+-42.699 checkoutservice T6 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to EUR successfully
+-42.693 checkoutservice T6 info Start convert currency from currency_code:"USD" units:2245  to EUR
+-42.610 checkoutservice T5 info Convert currency from currency_code:"USD" units:2245  to CAD successfully
+-42.610 checkoutservice T5 info Query cost of products [product_id:"L9ECAV7KIM" quantity:6  product_id:"0PUK6V6EV0" quantity:6  product_id:"OLJCESPC7Z" quantity:2  product_id:"LS4PSXUNUM" quantity:3  product_id:"6E92ZMYYFZ" quantity:13  product_id:"66VCHSJNUP" quantity:6  product_id:"2ZYFJ3GM2N" quantity:4 ] succefully
+-42.610 checkoutservice T5 info Quote shipping with items [product_id:"L9ECAV7KIM" quantity:6  product_id:"0PUK6V6EV0" quantity:6  product_id:"OLJCESPC7Z" quantity:2  product_id:"LS4PSXUNUM" quantity:3  product_id:"6E92ZMYYFZ" quantity:13  product_id:"66VCHSJNUP" quantity:6  product_id:"2ZYFJ3GM2N" quantity:4 ]
+-42.600 checkoutservice T6 info Convert currency from currency_code:"USD" units:2245  to EUR successfully
+-42.600 checkoutservice T6 info Query cost of products [product_id:"0PUK6V6EV0" quantity:10  product_id:"2ZYFJ3GM2N" quantity:4 ] succefully
+-42.600 checkoutservice T6 info Quote shipping with items [product_id:"0PUK6V6EV0" quantity:10  product_id:"2ZYFJ3GM2N" quantity:4 ]
+-42.599 checkoutservice T5 info Get shipping cost currency_code:"USD" units:19723
+-42.599 checkoutservice T5 info Start convert currency from currency_code:"USD" units:19723  to CAD
+-42.593 checkoutservice T6 info Get shipping cost currency_code:"USD" units:79 nanos:20000000
+-42.593 checkoutservice T6 info Start convert currency from currency_code:"USD" units:79 nanos:20000000  to EUR
+-42.516 checkoutservice T5 info Convert currency from currency_code:"USD" units:19723  to CAD successfully
+-42.516 checkoutservice T5 info Prepare order of user c7263a5e-ad33-4673-9f5c-7556447ca3a9 successfully
+-42.516 checkoutservice T5 info Start charge card
+-42.511 checkoutservice T6 info Convert currency from currency_code:"USD" units:79 nanos:20000000  to EUR successfully
+-42.511 checkoutservice T6 info Prepare order of user 89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a successfully
+-42.511 checkoutservice T6 info Start charge card
+-42.502 checkoutservice T6 info Charge successfully
+-42.502 checkoutservice T5 info Charge successfully
+-42.502 checkoutservice T6 info Payment went through (transaction_id: ed60e07c-962c-45c1-bf90-112f15eabd0d)
+-42.502 checkoutservice T5 info Payment went through (transaction_id: 98e885cc-92b9-4d58-a782-4a6726c35565)
+-42.502 checkoutservice T5 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-42.502 checkoutservice T6 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-42.496 checkoutservice T6 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-42.496 checkoutservice T6 info Start empty the cart of user 89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a
+-42.496 checkoutservice T5 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-42.496 checkoutservice T5 info Start empty the cart of user c7263a5e-ad33-4673-9f5c-7556447ca3a9
+-42.486 checkoutservice T6 info Empty the cart of user 89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a successfully
+-42.486 checkoutservice T6 info Start send Order Confirmation to email someone@example.com
+-42.486 checkoutservice T5 info Empty the cart of user c7263a5e-ad33-4673-9f5c-7556447ca3a9 successfully
+-42.486 checkoutservice T5 info Start send Order Confirmation to email someone@example.com
+-42.410 checkoutservice T6 info Order confirmation email sent to "someone@example.com"
+-42.410 checkoutservice T6 info PlaceOrder user_id="89d01ba2-dbe7-42d0-8ffa-27fc2e93b42a" user_currency="EUR" successfully
+-42.410 checkoutservice T5 info Order confirmation email sent to "someone@example.com"
+-42.410 checkoutservice T5 info PlaceOrder user_id="c7263a5e-ad33-4673-9f5c-7556447ca3a9" user_currency="CAD" successfully
+-42.398 checkoutservice T7 info Start PlaceOrder user_id="bb6881dc-f954-45f4-b48e-4c43719f6399" user_currency="CAD"
+-42.398 checkoutservice T7 info Get OrderID e0b23e18-22e4-11ed-846e-c22143dd2699
+-42.398 checkoutservice T7 info Start prepare order of user bb6881dc-f954-45f4-b48e-4c43719f6399
+-42.398 checkoutservice T7 info Query cart of user bb6881dc-f954-45f4-b48e-4c43719f6399
+-42.391 checkoutservice T7 info Get user bb6881dc-f954-45f4-b48e-4c43719f6399 cart items:<product_id:"LS4PSXUNUM" quantity:4 > items:<product_id:"L9ECAV7KIM" quantity:3 >
+-42.391 checkoutservice T7 info Start query cost of products [product_id:"LS4PSXUNUM" quantity:4  product_id:"L9ECAV7KIM" quantity:3 ]
+-42.357 checkoutservice T7 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD
+-42.304 checkoutservice T7 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD successfully
+-42.297 checkoutservice T7 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to CAD
+-42.292 checkoutservice T7 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to CAD successfully
+-42.292 checkoutservice T7 info Query cost of products [product_id:"LS4PSXUNUM" quantity:4  product_id:"L9ECAV7KIM" quantity:3 ] succefully
+-42.292 checkoutservice T7 info Quote shipping with items [product_id:"LS4PSXUNUM" quantity:4  product_id:"L9ECAV7KIM" quantity:3 ]
+-42.284 checkoutservice T7 info Get shipping cost currency_code:"USD" units:20 nanos:960000000
+-42.284 checkoutservice T7 info Start convert currency from currency_code:"USD" units:20 nanos:960000000  to CAD
+-42.214 checkoutservice T7 info Convert currency from currency_code:"USD" units:20 nanos:960000000  to CAD successfully
+-42.214 checkoutservice T7 info Prepare order of user bb6881dc-f954-45f4-b48e-4c43719f6399 successfully
+-42.213 checkoutservice T7 info Start charge card
+-42.207 checkoutservice T7 info Charge successfully
+-42.207 checkoutservice T7 info Payment went through (transaction_id: 237bd7fd-dcb9-40b8-8258-592a1b7ffb33)
+-42.207 checkoutservice T7 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-42.200 checkoutservice T7 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-42.200 checkoutservice T7 info Start empty the cart of user bb6881dc-f954-45f4-b48e-4c43719f6399
+-42.192 checkoutservice T7 info Empty the cart of user bb6881dc-f954-45f4-b48e-4c43719f6399 successfully
+-42.192 checkoutservice T7 info Start send Order Confirmation to email someone@example.com
+-42.185 checkoutservice T7 info Order confirmation email sent to "someone@example.com"
+-42.184 checkoutservice T7 info PlaceOrder user_id="bb6881dc-f954-45f4-b48e-4c43719f6399" user_currency="CAD" successfully
+-40.703 checkoutservice T8 info Start PlaceOrder user_id="6c1963cb-92ca-4902-b54f-3b8889deeb94" user_currency="CAD"
+-40.703 checkoutservice T8 info Get OrderID e1b4f6d8-22e4-11ed-846e-c22143dd2699
+-40.703 checkoutservice T8 info Start prepare order of user 6c1963cb-92ca-4902-b54f-3b8889deeb94
+-40.703 checkoutservice T8 info Query cart of user 6c1963cb-92ca-4902-b54f-3b8889deeb94
+-40.695 checkoutservice T8 info Get user 6c1963cb-92ca-4902-b54f-3b8889deeb94 cart items:<product_id:"LS4PSXUNUM" quantity:1 >
+-40.695 checkoutservice T8 info Start query cost of products [product_id:"LS4PSXUNUM" quantity:1 ]
+-40.688 checkoutservice T8 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD
+-40.682 checkoutservice T8 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD successfully
+-40.682 checkoutservice T8 info Query cost of products [product_id:"LS4PSXUNUM" quantity:1 ] succefully
+-40.682 checkoutservice T8 info Quote shipping with items [product_id:"LS4PSXUNUM" quantity:1 ]
+-40.674 checkoutservice T8 info Get shipping cost currency_code:"USD" units:4 nanos:730000000
+-40.674 checkoutservice T8 info Start convert currency from currency_code:"USD" units:4 nanos:730000000  to CAD
+-40.668 checkoutservice T8 info Convert currency from currency_code:"USD" units:4 nanos:730000000  to CAD successfully
+-40.668 checkoutservice T8 info Prepare order of user 6c1963cb-92ca-4902-b54f-3b8889deeb94 successfully
+-40.668 checkoutservice T8 info Start charge card
+-40.660 checkoutservice T8 info Charge successfully
+-40.660 checkoutservice T8 info Payment went through (transaction_id: 73299319-c1de-45d8-9cb4-9be1296b134a)
+-40.660 checkoutservice T8 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-40.611 checkoutservice T8 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-40.611 checkoutservice T8 info Start empty the cart of user 6c1963cb-92ca-4902-b54f-3b8889deeb94
+-40.594 checkoutservice T8 info Empty the cart of user 6c1963cb-92ca-4902-b54f-3b8889deeb94 successfully
+-40.594 checkoutservice T8 info Start send Order Confirmation to email someone@example.com
+-40.587 checkoutservice T8 info Order confirmation email sent to "someone@example.com"
+-40.587 checkoutservice T8 info PlaceOrder user_id="6c1963cb-92ca-4902-b54f-3b8889deeb94" user_currency="CAD" successfully
+-36.710 checkoutservice T9 info Start PlaceOrder user_id="0023f2e3-c19c-4043-a378-87f04f560004" user_currency="USD"
+-36.710 checkoutservice T9 info Get OrderID e41627e6-22e4-11ed-846e-c22143dd2699
+-36.710 checkoutservice T9 info Start prepare order of user 0023f2e3-c19c-4043-a378-87f04f560004
+-36.710 checkoutservice T9 info Query cart of user 0023f2e3-c19c-4043-a378-87f04f560004
+-36.699 checkoutservice T9 info Get user 0023f2e3-c19c-4043-a378-87f04f560004 cart items:<product_id:"1YMWWN1N4O" quantity:2 > items:<product_id:"6E92ZMYYFZ" quantity:4 >
+-36.698 checkoutservice T9 info Start query cost of products [product_id:"1YMWWN1N4O" quantity:2  product_id:"6E92ZMYYFZ" quantity:4 ]
+-36.689 checkoutservice T9 info Start convert currency from currency_code:"USD" units:124  to USD
+-36.680 checkoutservice T9 info Convert currency from currency_code:"USD" units:124  to USD successfully
+-36.675 checkoutservice T9 info Start convert currency from currency_code:"USD" units:12 nanos:300000000  to USD
+-36.669 checkoutservice T9 info Convert currency from currency_code:"USD" units:12 nanos:300000000  to USD successfully
+-36.669 checkoutservice T9 info Query cost of products [product_id:"1YMWWN1N4O" quantity:2  product_id:"6E92ZMYYFZ" quantity:4 ] succefully
+-36.669 checkoutservice T9 info Quote shipping with items [product_id:"1YMWWN1N4O" quantity:2  product_id:"6E92ZMYYFZ" quantity:4 ]
+-36.663 checkoutservice T9 info Get shipping cost currency_code:"USD" units:17 nanos:210000000
+-36.663 checkoutservice T9 info Start convert currency from currency_code:"USD" units:17 nanos:210000000  to USD
+-36.613 checkoutservice T9 info Convert currency from currency_code:"USD" units:17 nanos:210000000  to USD successfully
+-36.613 checkoutservice T9 info Prepare order of user 0023f2e3-c19c-4043-a378-87f04f560004 successfully
+-36.613 checkoutservice T9 info Start charge card
+-36.605 checkoutservice T9 info Charge successfully
+-36.605 checkoutservice T9 info Payment went through (transaction_id: 76c5a33b-cdbd-49cf-8fd1-292fd3382e35)
+-36.604 checkoutservice T9 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-36.598 checkoutservice T9 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-36.598 checkoutservice T9 info Start empty the cart of user 0023f2e3-c19c-4043-a378-87f04f560004
+-36.591 checkoutservice T9 info Empty the cart of user 0023f2e3-c19c-4043-a378-87f04f560004 successfully
+-36.591 checkoutservice T9 info Start send Order Confirmation to email someone@example.com
+-36.585 checkoutservice T9 info Order confirmation email sent to "someone@example.com"
+-36.585 checkoutservice T9 info PlaceOrder user_id="0023f2e3-c19c-4043-a378-87f04f560004" user_currency="USD" successfully
+-30.814 checkoutservice T10 info Start PlaceOrder user_id="6dca47d7-27fb-4a19-8737-3236141d201a" user_currency="USD"
+-30.813 checkoutservice T10 info Get OrderID e799eb66-22e4-11ed-846e-c22143dd2699
+-30.813 checkoutservice T10 info Start prepare order of user 6dca47d7-27fb-4a19-8737-3236141d201a
+-30.813 checkoutservice T10 info Query cart of user 6dca47d7-27fb-4a19-8737-3236141d201a
+-30.802 checkoutservice T10 info Get user 6dca47d7-27fb-4a19-8737-3236141d201a cart items:<product_id:"L9ECAV7KIM" quantity:10 > items:<product_id:"6E92ZMYYFZ" quantity:1 > items:<product_id:"OLJCESPC7Z" quantity:5 >
+-30.802 checkoutservice T10 info Start query cost of products [product_id:"L9ECAV7KIM" quantity:10  product_id:"6E92ZMYYFZ" quantity:1  product_id:"OLJCESPC7Z" quantity:5 ]
+-30.793 checkoutservice T10 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to USD
+-30.697 checkoutservice T10 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to USD successfully
+-30.690 checkoutservice T10 info Start convert currency from currency_code:"USD" units:12 nanos:300000000  to USD
+-30.516 checkoutservice T10 info Convert currency from currency_code:"USD" units:12 nanos:300000000  to USD successfully
+-30.509 checkoutservice T10 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to USD
+-30.494 checkoutservice T10 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to USD successfully
+-30.494 checkoutservice T10 info Query cost of products [product_id:"L9ECAV7KIM" quantity:10  product_id:"6E92ZMYYFZ" quantity:1  product_id:"OLJCESPC7Z" quantity:5 ] succefully
+-30.494 checkoutservice T10 info Quote shipping with items [product_id:"L9ECAV7KIM" quantity:10  product_id:"6E92ZMYYFZ" quantity:1  product_id:"OLJCESPC7Z" quantity:5 ]
+-30.484 checkoutservice T10 info Get shipping cost currency_code:"USD" units:116 nanos:900000000
+-30.484 checkoutservice T10 info Start convert currency from currency_code:"USD" units:116 nanos:900000000  to USD
+-30.415 checkoutservice T10 info Convert currency from currency_code:"USD" units:116 nanos:900000000  to USD successfully
+-30.415 checkoutservice T10 info Prepare order of user 6dca47d7-27fb-4a19-8737-3236141d201a successfully
+-30.414 checkoutservice T10 info Start charge card
+-30.403 checkoutservice T10 info Charge successfully
+-30.403 checkoutservice T10 info Payment went through (transaction_id: 28c2a3ed-12a2-4d97-a0cf-002c1795aedd)
+-30.403 checkoutservice T10 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-30.395 checkoutservice T10 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-30.395 checkoutservice T10 info Start empty the cart of user 6dca47d7-27fb-4a19-8737-3236141d201a
+-30.388 checkoutservice T10 info Empty the cart of user 6dca47d7-27fb-4a19-8737-3236141d201a successfully
+-30.388 checkoutservice T10 info Start send Order Confirmation to email someone@example.com
+-30.375 checkoutservice T10 info Order confirmation email sent to "someone@example.com"
+-30.375 checkoutservice T10 info PlaceOrder user_id="6dca47d7-27fb-4a19-8737-3236141d201a" user_currency="USD" successfully
+-25.677 checkoutservice T11 info Start PlaceOrder user_id="5df1c635-43dd-4fb9-873d-3dc7197e75ae" user_currency="EUR"
+-25.677 checkoutservice T11 info Get OrderID eaa9a7a5-22e4-11ed-846e-c22143dd2699
+-25.677 checkoutservice T11 info Start prepare order of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae
+-25.677 checkoutservice T11 info Query cart of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae
+-25.666 checkoutservice T11 info Get user 5df1c635-43dd-4fb9-873d-3dc7197e75ae cart items:<product_id:"OLJCESPC7Z" quantity:11 > items:<product_id:"LS4PSXUNUM" quantity:3 > items:<product_id:"1YMWWN1N4O" quantity:2 >
+-25.666 checkoutservice T11 info Start query cost of products [product_id:"OLJCESPC7Z" quantity:11  product_id:"LS4PSXUNUM" quantity:3  product_id:"1YMWWN1N4O" quantity:2 ]
+-25.657 checkoutservice T11 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to EUR
+-25.613 checkoutservice T11 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to EUR successfully
+-25.605 checkoutservice T11 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to EUR
+-25.600 checkoutservice T11 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to EUR successfully
+-25.594 checkoutservice T11 info Start convert currency from currency_code:"USD" units:124  to EUR
+-25.588 checkoutservice T11 info Convert currency from currency_code:"USD" units:124  to EUR successfully
+-25.588 checkoutservice T11 info Query cost of products [product_id:"OLJCESPC7Z" quantity:11  product_id:"LS4PSXUNUM" quantity:3  product_id:"1YMWWN1N4O" quantity:2 ] succefully
+-25.588 checkoutservice T11 info Quote shipping with items [product_id:"OLJCESPC7Z" quantity:11  product_id:"LS4PSXUNUM" quantity:3  product_id:"1YMWWN1N4O" quantity:2 ]
+-25.579 checkoutservice T11 info Get shipping cost currency_code:"USD" units:116 nanos:900000000
+-25.579 checkoutservice T11 info Start convert currency from currency_code:"USD" units:116 nanos:900000000  to EUR
+-25.516 checkoutservice T11 info Convert currency from currency_code:"USD" units:116 nanos:900000000  to EUR successfully
+-25.516 checkoutservice T11 info Prepare order of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae successfully
+-25.516 checkoutservice T11 info Start charge card
+-25.510 checkoutservice T11 info Charge successfully
+-25.510 checkoutservice T11 info Payment went through (transaction_id: efa05554-dc33-43bb-bfe2-0852ba024f32)
+-25.510 checkoutservice T11 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-25.501 checkoutservice T11 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-25.501 checkoutservice T11 info Start empty the cart of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae
+-25.494 checkoutservice T11 info Empty the cart of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae successfully
+-25.494 checkoutservice T11 info Start send Order Confirmation to email someone@example.com
+-25.488 checkoutservice T11 info Order confirmation email sent to "someone@example.com"
+-25.488 checkoutservice T11 info PlaceOrder user_id="5df1c635-43dd-4fb9-873d-3dc7197e75ae" user_currency="EUR" successfully
+-15.177 checkoutservice T12 info Start PlaceOrder user_id="5df1c635-43dd-4fb9-873d-3dc7197e75ae" user_currency="EUR"
+-15.177 checkoutservice T12 info Get OrderID f0ebe766-22e4-11ed-846e-c22143dd2699
+-15.177 checkoutservice T12 info Start prepare order of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae
+-15.177 checkoutservice T12 info Query cart of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae
+-15.163 checkoutservice T12 info Get user 5df1c635-43dd-4fb9-873d-3dc7197e75ae cart items:<product_id:"66VCHSJNUP" quantity:5 >
+-15.163 checkoutservice T12 info Start query cost of products [product_id:"66VCHSJNUP" quantity:5 ]
+-15.153 checkoutservice T12 info Start convert currency from currency_code:"USD" units:12 nanos:490000000  to EUR
+-15.146 checkoutservice T12 info Convert currency from currency_code:"USD" units:12 nanos:490000000  to EUR successfully
+-15.146 checkoutservice T12 info Query cost of products [product_id:"66VCHSJNUP" quantity:5 ] succefully
+-15.146 checkoutservice T12 info Quote shipping with items [product_id:"66VCHSJNUP" quantity:5 ]
+-15.137 checkoutservice T12 info Get shipping cost currency_code:"USD" units:14
+-15.137 checkoutservice T12 info Start convert currency from currency_code:"USD" units:14  to EUR
+-15.132 checkoutservice T12 info Convert currency from currency_code:"USD" units:14  to EUR successfully
+-15.132 checkoutservice T12 info Prepare order of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae successfully
+-15.132 checkoutservice T12 info Start charge card
+-15.122 checkoutservice T12 info Charge successfully
+-15.121 checkoutservice T12 info Payment went through (transaction_id: 1e2d3402-ece7-440e-83c3-65ca27ad1d84)
+-15.121 checkoutservice T12 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-15.113 checkoutservice T12 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-15.112 checkoutservice T12 info Start empty the cart of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae
+-15.105 checkoutservice T12 info Empty the cart of user 5df1c635-43dd-4fb9-873d-3dc7197e75ae successfully
+-15.105 checkoutservice T12 info Start send Order Confirmation to email someone@example.com
+-15.097 checkoutservice T12 info Order confirmation email sent to "someone@example.com"
+-15.097 checkoutservice T12 info PlaceOrder user_id="5df1c635-43dd-4fb9-873d-3dc7197e75ae" user_currency="EUR" successfully
+-9.144 checkoutservice T13 info Start PlaceOrder user_id="15c5b88c-74c4-4c4f-820b-269210371267" user_currency="CAD"
+-9.143 checkoutservice T13 info Get OrderID f484801e-22e4-11ed-846e-c22143dd2699
+-9.143 checkoutservice T13 info Start prepare order of user 15c5b88c-74c4-4c4f-820b-269210371267
+-9.143 checkoutservice T13 info Query cart of user 15c5b88c-74c4-4c4f-820b-269210371267
+-9.134 checkoutservice T13 info Get user 15c5b88c-74c4-4c4f-820b-269210371267 cart items:<product_id:"9SIQT8TOJO" quantity:8 > items:<product_id:"6E92ZMYYFZ" quantity:6 > items:<product_id:"LS4PSXUNUM" quantity:1 > items:<product_id:"OLJCESPC7Z" quantity:10 > items:<product_id:"0PUK6V6EV0" quantity:3 >
+-9.134 checkoutservice T13 info Start query cost of products [product_id:"9SIQT8TOJO" quantity:8  product_id:"6E92ZMYYFZ" quantity:6  product_id:"LS4PSXUNUM" quantity:1  product_id:"OLJCESPC7Z" quantity:10  product_id:"0PUK6V6EV0" quantity:3 ]
+-9.125 checkoutservice T13 info Start convert currency from currency_code:"USD" units:789 nanos:500000000  to CAD
+-9.113 checkoutservice T13 info Convert currency from currency_code:"USD" units:789 nanos:500000000  to CAD successfully
+-9.107 checkoutservice T13 info Start convert currency from currency_code:"USD" units:12 nanos:300000000  to CAD
+-9.100 checkoutservice T13 info Convert currency from currency_code:"USD" units:12 nanos:300000000  to CAD successfully
+-9.095 checkoutservice T13 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD
+-9.089 checkoutservice T13 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to CAD successfully
+-9.084 checkoutservice T13 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to CAD
+-9.013 checkoutservice T13 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to CAD successfully
+-9.007 checkoutservice T13 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to CAD
+-8.909 checkoutservice T13 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to CAD successfully
+-8.908 checkoutservice T13 info Query cost of products [product_id:"9SIQT8TOJO" quantity:8  product_id:"6E92ZMYYFZ" quantity:6  product_id:"LS4PSXUNUM" quantity:1  product_id:"OLJCESPC7Z" quantity:10  product_id:"0PUK6V6EV0" quantity:3 ] succefully
+-8.908 checkoutservice T13 info Quote shipping with items [product_id:"9SIQT8TOJO" quantity:8  product_id:"6E92ZMYYFZ" quantity:6  product_id:"LS4PSXUNUM" quantity:1  product_id:"OLJCESPC7Z" quantity:10  product_id:"0PUK6V6EV0" quantity:3 ]
+-8.902 checkoutservice T13 info Get shipping cost currency_code:"USD" units:1437 nanos:280000000
+-8.901 checkoutservice T13 info Start convert currency from currency_code:"USD" units:1437 nanos:280000000  to CAD
+-8.708 checkoutservice T13 info Convert currency from currency_code:"USD" units:1437 nanos:280000000  to CAD successfully
+-8.707 checkoutservice T13 info Prepare order of user 15c5b88c-74c4-4c4f-820b-269210371267 successfully
+-8.707 checkoutservice T13 info Start charge card
+-8.700 checkoutservice T13 info Charge successfully
+-8.700 checkoutservice T13 info Payment went through (transaction_id: 29a30ae8-e879-42d9-8750-145c2e7f7ce2)
+-8.700 checkoutservice T13 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-8.694 checkoutservice T13 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-8.694 checkoutservice T13 info Start empty the cart of user 15c5b88c-74c4-4c4f-820b-269210371267
+-8.686 checkoutservice T13 info Empty the cart of user 15c5b88c-74c4-4c4f-820b-269210371267 successfully
+-8.686 checkoutservice T13 info Start send Order Confirmation to email someone@example.com
+-8.680 checkoutservice T13 info Order confirmation email sent to "someone@example.com"
+-8.680 checkoutservice T13 info PlaceOrder user_id="15c5b88c-74c4-4c4f-820b-269210371267" user_currency="CAD" successfully
+-3.813 checkoutservice T14 info Start PlaceOrder user_id="9ac185d6-c2f7-4118-9618-6acde592fada" user_currency="USD"
+-3.812 checkoutservice T14 info Get OrderID f7b1f2d9-22e4-11ed-846e-c22143dd2699
+-3.812 checkoutservice T14 info Start prepare order of user 9ac185d6-c2f7-4118-9618-6acde592fada
+-3.812 checkoutservice T14 info Query cart of user 9ac185d6-c2f7-4118-9618-6acde592fada
+-3.803 checkoutservice T14 info Get user 9ac185d6-c2f7-4118-9618-6acde592fada cart items:<product_id:"0PUK6V6EV0" quantity:10 > items:<product_id:"LS4PSXUNUM" quantity:20 >
+-3.803 checkoutservice T14 info Start query cost of products [product_id:"0PUK6V6EV0" quantity:10  product_id:"LS4PSXUNUM" quantity:20 ]
+-3.756 checkoutservice T14 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to USD
+-3.748 checkoutservice T14 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to USD successfully
+-3.742 checkoutservice T14 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to USD
+-3.737 checkoutservice T14 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to USD successfully
+-3.737 checkoutservice T14 info Query cost of products [product_id:"0PUK6V6EV0" quantity:10  product_id:"LS4PSXUNUM" quantity:20 ] succefully
+-3.737 checkoutservice T14 info Quote shipping with items [product_id:"0PUK6V6EV0" quantity:10  product_id:"LS4PSXUNUM" quantity:20 ]
+-3.718 checkoutservice T14 info Get shipping cost currency_code:"USD" units:2217
+-3.718 checkoutservice T14 info Start convert currency from currency_code:"USD" units:2217  to USD
+-3.713 checkoutservice T14 info Convert currency from currency_code:"USD" units:2217  to USD successfully
+-3.713 checkoutservice T14 info Prepare order of user 9ac185d6-c2f7-4118-9618-6acde592fada successfully
+-3.713 checkoutservice T14 info Start charge card
+-3.708 checkoutservice T14 info Charge successfully
+-3.707 checkoutservice T14 info Payment went through (transaction_id: 46945568-ddb0-4ad5-9d82-8799accd6590)
+-3.707 checkoutservice T14 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+-3.703 checkoutservice T14 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+-3.703 checkoutservice T14 info Start empty the cart of user 9ac185d6-c2f7-4118-9618-6acde592fada
+-3.695 checkoutservice T14 info Empty the cart of user 9ac185d6-c2f7-4118-9618-6acde592fada successfully
+-3.695 checkoutservice T14 info Start send Order Confirmation to email someone@example.com
+-3.689 checkoutservice T14 info Order confirmation email sent to "someone@example.com"
+-3.689 checkoutservice T14 info PlaceOrder user_id="9ac185d6-c2f7-4118-9618-6acde592fada" user_currency="USD" successfully
+1.564 checkoutservice T15 info Start PlaceOrder user_id="231caf8d-2f21-4d94-b48a-1e135c6fde50" user_currency="JPY"
+1.564 checkoutservice T15 info Get OrderID fae656f3-22e4-11ed-846e-c22143dd2699
+1.564 checkoutservice T15 info Start prepare order of user 231caf8d-2f21-4d94-b48a-1e135c6fde50
+1.564 checkoutservice T15 info Query cart of user 231caf8d-2f21-4d94-b48a-1e135c6fde50
+1.578 checkoutservice T15 info Get user 231caf8d-2f21-4d94-b48a-1e135c6fde50 cart items:<product_id:"0PUK6V6EV0" quantity:3 > items:<product_id:"66VCHSJNUP" quantity:10 >
+1.579 checkoutservice T15 info Start query cost of products [product_id:"0PUK6V6EV0" quantity:3  product_id:"66VCHSJNUP" quantity:10 ]
+1.589 checkoutservice T15 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to JPY
+1.598 checkoutservice T15 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to JPY successfully
+1.604 checkoutservice T15 info Start convert currency from currency_code:"USD" units:12 nanos:490000000  to JPY
+1.608 checkoutservice T15 info Convert currency from currency_code:"USD" units:12 nanos:490000000  to JPY successfully
+1.609 checkoutservice T15 info Query cost of products [product_id:"0PUK6V6EV0" quantity:3  product_id:"66VCHSJNUP" quantity:10 ] succefully
+1.609 checkoutservice T15 info Quote shipping with items [product_id:"0PUK6V6EV0" quantity:3  product_id:"66VCHSJNUP" quantity:10 ]
+1.618 checkoutservice T15 info Get shipping cost currency_code:"USD" units:65 nanos:190000000
+1.618 checkoutservice T15 info Start convert currency from currency_code:"USD" units:65 nanos:190000000  to JPY
+1.623 checkoutservice T15 info Convert currency from currency_code:"USD" units:65 nanos:190000000  to JPY successfully
+1.623 checkoutservice T15 info Prepare order of user 231caf8d-2f21-4d94-b48a-1e135c6fde50 successfully
+1.623 checkoutservice T15 info Start charge card
+1.633 checkoutservice T15 info Charge successfully
+1.633 checkoutservice T15 info Payment went through (transaction_id: d66a3600-76e3-4c7a-8749-1e02afb6180b)
+1.633 checkoutservice T15 info Start ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043
+1.639 checkoutservice T15 info Ship Order to address street_address:"1600 Amphitheatre Parkway" city:"Mountain View" state:"CA" country:"United States" zip_code:94043  successfully
+1.639 checkoutservice T15 info Start empty the cart of user 231caf8d-2f21-4d94-b48a-1e135c6fde50
+1.645 checkoutservice T15 info Empty the cart of user 231caf8d-2f21-4d94-b48a-1e135c6fde50 successfully
+1.645 checkoutservice T15 info Start send Order Confirmation to email someone@example.com
+1.653 checkoutservice T15 info Order confirmation email sent to "someone@example.com"
+1.653 checkoutservice T15 info PlaceOrder user_id="231caf8d-2f21-4d94-b48a-1e135c6fde50" user_currency="JPY" successfully
+7.964 checkoutservice T16 info Start PlaceOrder user_id="13400d6c-3d10-49bd-95c3-1810573f7530" user_currency="EUR"
+7.964 checkoutservice T16 info Get OrderID feb6f163-22e4-11ed-846e-c22143dd2699
+7.964 checkoutservice T16 info Start prepare order of user 13400d6c-3d10-49bd-95c3-1810573f7530
+7.964 checkoutservice T16 info Query cart of user 13400d6c-3d10-49bd-95c3-1810573f7530
+7.977 checkoutservice T16 info Get user 13400d6c-3d10-49bd-95c3-1810573f7530 cart items:<product_id:"6E92ZMYYFZ" quantity:3 > items:<product_id:"9SIQT8TOJO" quantity:4 > items:<product_id:"L9ECAV7KIM" quantity:10 > items:<product_id:"2ZYFJ3GM2N" quantity:10 > items:<product_id:"1YMWWN1N4O" quantity:5 >
+7.977 checkoutservice T16 info Start query cost of products [product_id:"6E92ZMYYFZ" quantity:3  product_id:"9SIQT8TOJO" quantity:4  product_id:"L9ECAV7KIM" quantity:10  product_id:"2ZYFJ3GM2N" quantity:10  product_id:"1YMWWN1N4O" quantity:5 ]
+7.991 checkoutservice T16 info Start convert currency from currency_code:"USD" units:12 nanos:300000000  to EUR
+7.999 checkoutservice T16 info Convert currency from currency_code:"USD" units:12 nanos:300000000  to EUR successfully
+8.009 checkoutservice T16 info Start convert currency from currency_code:"USD" units:789 nanos:500000000  to EUR
+8.014 checkoutservice T16 info Convert currency from currency_code:"USD" units:789 nanos:500000000  to EUR successfully
+8.020 checkoutservice T16 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to EUR
+8.026 checkoutservice T16 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to EUR successfully
+8.032 checkoutservice T16 info Start convert currency from currency_code:"USD" units:2245  to EUR
+8.084 checkoutservice T16 info Convert currency from currency_code:"USD" units:2245  to EUR successfully
+8.094 checkoutservice T16 info Start convert currency from currency_code:"USD" units:124  to EUR
+8.099 checkoutservice T16 info Convert currency from currency_code:"USD" units:124  to EUR successfully
+8.099 checkoutservice T16 info Query cost of products [product_id:"6E92ZMYYFZ" quantity:3  product_id:"9SIQT8TOJO" quantity:4  product_id:"L9ECAV7KIM" quantity:10  product_id:"2ZYFJ3GM2N" quantity:10  product_id:"1YMWWN1N4O" quantity:5 ] succefully
+8.099 checkoutservice T16 info Quote shipping with items [product_id:"6E92ZMYYFZ" quantity:3  product_id:"9SIQT8TOJO" quantity:4  product_id:"L9ECAV7KIM" quantity:10  product_id:"2ZYFJ3GM2N" quantity:10  product_id:"1YMWWN1N4O" quantity:5 ]
+8.118 checkoutservice T16 info Get shipping cost currency_code:"USD" units:3425 nanos:880000000
+8.118 checkoutservice T16 info Start convert currency from currency_code:"USD" units:3425 nanos:880000000  to EUR
+8.123 checkoutservice T16 info Convert currency from currency_code:"USD" units:3425 nanos:880000000  to EUR successfully
+8.123 checkoutservice T16 info Prepare order of user 13400d6c-3d10-49bd-95c3-1810573f7530 successfully
+8.124 checkoutservice T16 info Start charge card
+8.139 checkoutservice T16 error Could not charge the card: charge card error.
+9.081 checkoutservice T17 info Start PlaceOrder user_id="779eacc3-0289-4134-b8e6-3efc7f38fb91" user_currency="USD"
+9.081 checkoutservice T17 info Get OrderID ff6160d8-22e4-11ed-846e-c22143dd2699
+9.081 checkoutservice T17 info Start prepare order of user 779eacc3-0289-4134-b8e6-3efc7f38fb91
+9.081 checkoutservice T17 info Query cart of user 779eacc3-0289-4134-b8e6-3efc7f38fb91
+9.090 checkoutservice T17 info Get user 779eacc3-0289-4134-b8e6-3efc7f38fb91 cart items:<product_id:"OLJCESPC7Z" quantity:10 > items:<product_id:"9SIQT8TOJO" quantity:10 >
+9.090 checkoutservice T17 info Start query cost of products [product_id:"OLJCESPC7Z" quantity:10  product_id:"9SIQT8TOJO" quantity:10 ]
+9.098 checkoutservice T17 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to USD
+9.103 checkoutservice T17 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to USD successfully
+9.108 checkoutservice T17 info Start convert currency from currency_code:"USD" units:789 nanos:500000000  to USD
+9.113 checkoutservice T17 info Convert currency from currency_code:"USD" units:789 nanos:500000000  to USD successfully
+9.114 checkoutservice T17 info Query cost of products [product_id:"OLJCESPC7Z" quantity:10  product_id:"9SIQT8TOJO" quantity:10 ] succefully
+9.114 checkoutservice T17 info Quote shipping with items [product_id:"OLJCESPC7Z" quantity:10  product_id:"9SIQT8TOJO" quantity:10 ]
+9.120 checkoutservice T17 info Get shipping cost currency_code:"USD" units:263
+9.120 checkoutservice T17 info Start convert currency from currency_code:"USD" units:263  to USD
+9.125 checkoutservice T17 info Convert currency from currency_code:"USD" units:263  to USD successfully
+9.125 checkoutservice T17 info Prepare order of user 779eacc3-0289-4134-b8e6-3efc7f38fb91 successfully
+9.125 checkoutservice T17 info Start charge card
+9.132 checkoutservice T17 error Could not charge the card: charge card error.
+17.250 checkoutservice T18 info Start PlaceOrder user_id="231caf8d-2f21-4d94-b48a-1e135c6fde50" user_currency="JPY"
+17.250 checkoutservice T18 info Get OrderID 043fd358-22e5-11ed-846e-c22143dd2699
+17.250 checkoutservice T18 info Start prepare order of user 231caf8d-2f21-4d94-b48a-1e135c6fde50
+17.250 checkoutservice T18 info Query cart of user 231caf8d-2f21-4d94-b48a-1e135c6fde50
+17.263 checkoutservice T18 info Get user 231caf8d-2f21-4d94-b48a-1e135c6fde50 cart items:<product_id:"0PUK6V6EV0" quantity:2 >
+17.263 checkoutservice T18 info Start query cost of products [product_id:"0PUK6V6EV0" quantity:2 ]
+17.273 checkoutservice T18 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to JPY
+17.282 checkoutservice T18 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to JPY successfully
+17.283 checkoutservice T18 info Query cost of products [product_id:"0PUK6V6EV0" quantity:2 ] succefully
+17.283 checkoutservice T18 info Quote shipping with items [product_id:"0PUK6V6EV0" quantity:2 ]
+17.290 checkoutservice T18 info Get shipping cost currency_code:"USD" units:6 nanos:650000000
+17.290 checkoutservice T18 info Start convert currency from currency_code:"USD" units:6 nanos:650000000  to JPY
+17.296 checkoutservice T18 info Convert currency from currency_code:"USD" units:6 nanos:650000000  to JPY successfully
+17.296 checkoutservice T18 info Prepare order of user 231caf8d-2f21-4d94-b48a-1e135c6fde50 successfully
+17.296 checkoutservice T18 info Start charge card
+17.304 checkoutservice T18 error Could not charge the card: charge card error.
+22.644 checkoutservice T19 info Start PlaceOrder user_id="15331350-3e24-4a69-9c10-f1271dde0220" user_currency="EUR"
+22.644 checkoutservice T19 info Get OrderID 0776dcf6-22e5-11ed-846e-c22143dd2699
+22.644 checkoutservice T19 info Start prepare order of user 15331350-3e24-4a69-9c10-f1271dde0220
+22.644 checkoutservice T19 info Query cart of user 15331350-3e24-4a69-9c10-f1271dde0220
+22.654 checkoutservice T19 info Get user 15331350-3e24-4a69-9c10-f1271dde0220 cart items:<product_id:"L9ECAV7KIM" quantity:10 > items:<product_id:"1YMWWN1N4O" quantity:6 > items:<product_id:"0PUK6V6EV0" quantity:12 > items:<product_id:"9SIQT8TOJO" quantity:6 >
+22.654 checkoutservice T19 info Start query cost of products [product_id:"L9ECAV7KIM" quantity:10  product_id:"1YMWWN1N4O" quantity:6  product_id:"0PUK6V6EV0" quantity:12  product_id:"9SIQT8TOJO" quantity:6 ]
+22.664 checkoutservice T19 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to EUR
+22.688 checkoutservice T19 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to EUR successfully
+22.694 checkoutservice T19 info Start convert currency from currency_code:"USD" units:124  to EUR
+22.700 checkoutservice T19 info Convert currency from currency_code:"USD" units:124  to EUR successfully
+22.706 checkoutservice T19 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to EUR
+22.714 checkoutservice T19 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to EUR successfully
+22.720 checkoutservice T19 info Start convert currency from currency_code:"USD" units:789 nanos:500000000  to EUR
+22.787 checkoutservice T19 info Convert currency from currency_code:"USD" units:789 nanos:500000000  to EUR successfully
+22.787 checkoutservice T19 info Query cost of products [product_id:"L9ECAV7KIM" quantity:10  product_id:"1YMWWN1N4O" quantity:6  product_id:"0PUK6V6EV0" quantity:12  product_id:"9SIQT8TOJO" quantity:6 ] succefully
+22.787 checkoutservice T19 info Quote shipping with items [product_id:"L9ECAV7KIM" quantity:10  product_id:"1YMWWN1N4O" quantity:6  product_id:"0PUK6V6EV0" quantity:12  product_id:"9SIQT8TOJO" quantity:6 ]
+22.798 checkoutservice T19 info Get shipping cost currency_code:"USD" units:5300 nanos:780000000
+22.798 checkoutservice T19 info Start convert currency from currency_code:"USD" units:5300 nanos:780000000  to EUR
+22.812 checkoutservice T19 info Convert currency from currency_code:"USD" units:5300 nanos:780000000  to EUR successfully
+22.812 checkoutservice T19 info Prepare order of user 15331350-3e24-4a69-9c10-f1271dde0220 successfully
+22.812 checkoutservice T19 info Start charge card
+22.882 checkoutservice T20 info Start PlaceOrder user_id="695dd38b-bf32-4d3d-90cf-34b361214b02" user_currency="JPY"
+22.882 checkoutservice T20 info Get OrderID 079b337f-22e5-11ed-846e-c22143dd2699
+22.882 checkoutservice T20 info Start prepare order of user 695dd38b-bf32-4d3d-90cf-34b361214b02
+22.882 checkoutservice T20 info Query cart of user 695dd38b-bf32-4d3d-90cf-34b361214b02
+22.888 checkoutservice T19 error Could not charge the card: charge card error.
+22.892 checkoutservice T20 info Get user 695dd38b-bf32-4d3d-90cf-34b361214b02 cart items:<product_id:"6E92ZMYYFZ" quantity:12 > items:<product_id:"9SIQT8TOJO" quantity:11 > items:<product_id:"OLJCESPC7Z" quantity:12 > items:<product_id:"L9ECAV7KIM" quantity:8 > items:<product_id:"0PUK6V6EV0" quantity:27 > items:<product_id:"2ZYFJ3GM2N" quantity:3 > items:<product_id:"LS4PSXUNUM" quantity:16 > items:<product_id:"66VCHSJNUP" quantity:2 >
+22.892 checkoutservice T20 info Start query cost of products [product_id:"6E92ZMYYFZ" quantity:12  product_id:"9SIQT8TOJO" quantity:11  product_id:"OLJCESPC7Z" quantity:12  product_id:"L9ECAV7KIM" quantity:8  product_id:"0PUK6V6EV0" quantity:27  product_id:"2ZYFJ3GM2N" quantity:3  product_id:"LS4PSXUNUM" quantity:16  product_id:"66VCHSJNUP" quantity:2 ]
+22.900 checkoutservice T20 info Start convert currency from currency_code:"USD" units:12 nanos:300000000  to JPY
+22.906 checkoutservice T20 info Convert currency from currency_code:"USD" units:12 nanos:300000000  to JPY successfully
+22.912 checkoutservice T20 info Start convert currency from currency_code:"USD" units:789 nanos:500000000  to JPY
+22.918 checkoutservice T20 info Convert currency from currency_code:"USD" units:789 nanos:500000000  to JPY successfully
+22.923 checkoutservice T20 info Start convert currency from currency_code:"USD" units:67 nanos:990000000  to JPY
+22.928 checkoutservice T20 info Convert currency from currency_code:"USD" units:67 nanos:990000000  to JPY successfully
+22.932 checkoutservice T20 info Start convert currency from currency_code:"USD" units:36 nanos:450000000  to JPY
+22.990 checkoutservice T20 info Convert currency from currency_code:"USD" units:36 nanos:450000000  to JPY successfully
+22.996 checkoutservice T20 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to JPY
+23.000 checkoutservice T20 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to JPY successfully
+23.006 checkoutservice T20 info Start convert currency from currency_code:"USD" units:2245  to JPY
+23.010 checkoutservice T20 info Convert currency from currency_code:"USD" units:2245  to JPY successfully
+23.016 checkoutservice T20 info Start convert currency from currency_code:"USD" units:24 nanos:330000000  to JPY
+23.086 checkoutservice T20 info Convert currency from currency_code:"USD" units:24 nanos:330000000  to JPY successfully
+23.092 checkoutservice T20 info Start convert currency from currency_code:"USD" units:12 nanos:490000000  to JPY
+23.097 checkoutservice T20 info Convert currency from currency_code:"USD" units:12 nanos:490000000  to JPY successfully
+23.097 checkoutservice T20 info Query cost of products [product_id:"6E92ZMYYFZ" quantity:12  product_id:"9SIQT8TOJO" quantity:11  product_id:"OLJCESPC7Z" quantity:12  product_id:"L9ECAV7KIM" quantity:8  product_id:"0PUK6V6EV0" quantity:27  product_id:"2ZYFJ3GM2N" quantity:3  product_id:"LS4PSXUNUM" quantity:16  product_id:"66VCHSJNUP" quantity:2 ] succefully
+23.098 checkoutservice T20 info Quote shipping with items [product_id:"6E92ZMYYFZ" quantity:12  product_id:"9SIQT8TOJO" quantity:11  product_id:"OLJCESPC7Z" quantity:12  product_id:"L9ECAV7KIM" quantity:8  product_id:"0PUK6V6EV0" quantity:27  product_id:"2ZYFJ3GM2N" quantity:3  product_id:"LS4PSXUNUM" quantity:16  product_id:"66VCHSJNUP" quantity:2 ]
+23.107 checkoutservice T20 info Get shipping cost currency_code:"USD" units:1447865160 nanos:360000000
+23.107 checkoutservice T20 info Start convert currency from currency_code:"USD" units:1447865160 nanos:360000000  to JPY
+23.112 checkoutservice T20 info Convert currency from currency_code:"USD" units:1447865160 nanos:360000000  to JPY successfully
+23.113 checkoutservice T20 info Prepare order of user 695dd38b-bf32-4d3d-90cf-34b361214b02 successfully
+23.113 checkoutservice T20 info Start charge card
+23.120 checkoutservice T20 error Could not charge the card: charge card error.
+23.944 checkoutservice T21 info Start PlaceOrder user_id="6dca47d7-27fb-4a19-8737-3236141d201a" user_currency="USD"
+23.944 checkoutservice T21 info Get OrderID 083d5110-22e5-11ed-846e-c22143dd2699
+23.945 checkoutservice T21 info Start prepare order of user 6dca47d7-27fb-4a19-8737-3236141d201a
+23.945 checkoutservice T21 info Query cart of user 6dca47d7-27fb-4a19-8737-3236141d201a
+23.952 checkoutservice T21 info Get user 6dca47d7-27fb-4a19-8737-3236141d201a cart items:<product_id:"0PUK6V6EV0" quantity:8 > items:<product_id:"1YMWWN1N4O" quantity:2 >
+23.952 checkoutservice T21 info Start query cost of products [product_id:"0PUK6V6EV0" quantity:8  product_id:"1YMWWN1N4O" quantity:2 ]
+23.959 checkoutservice T21 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to USD
+23.968 checkoutservice T21 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to USD successfully
+23.972 checkoutservice T21 info Start convert currency from currency_code:"USD" units:124  to USD
+23.988 checkoutservice T21 info Convert currency from currency_code:"USD" units:124  to USD successfully
+23.988 checkoutservice T21 info Query cost of products [product_id:"0PUK6V6EV0" quantity:8  product_id:"1YMWWN1N4O" quantity:2 ] succefully
+23.988 checkoutservice T21 info Quote shipping with items [product_id:"0PUK6V6EV0" quantity:8  product_id:"1YMWWN1N4O" quantity:2 ]
+23.996 checkoutservice T21 info Get shipping cost currency_code:"USD" units:37
+23.996 checkoutservice T21 info Start convert currency from currency_code:"USD" units:37  to USD
+24.003 checkoutservice T21 info Convert currency from currency_code:"USD" units:37  to USD successfully
+24.003 checkoutservice T21 info Prepare order of user 6dca47d7-27fb-4a19-8737-3236141d201a successfully
+24.003 checkoutservice T21 info Start charge card
+24.010 checkoutservice T21 error Could not charge the card: charge card error.
+28.232 checkoutservice T22 info Start PlaceOrder user_id="6dca47d7-27fb-4a19-8737-3236141d201a" user_currency="USD"
+28.232 checkoutservice T22 info Get OrderID 0acb8cd2-22e5-11ed-846e-c22143dd2699
+28.232 checkoutservice T22 info Start prepare order of user 6dca47d7-27fb-4a19-8737-3236141d201a
+28.232 checkoutservice T22 info Query cart of user 6dca47d7-27fb-4a19-8737-3236141d201a
+28.244 checkoutservice T22 info Get user 6dca47d7-27fb-4a19-8737-3236141d201a cart items:<product_id:"0PUK6V6EV0" quantity:8 > items:<product_id:"1YMWWN1N4O" quantity:2 > items:<product_id:"66VCHSJNUP" quantity:10 >
+28.244 checkoutservice T22 info Start query cost of products [product_id:"0PUK6V6EV0" quantity:8  product_id:"1YMWWN1N4O" quantity:2  product_id:"66VCHSJNUP" quantity:10 ]
+28.256 checkoutservice T22 info Start convert currency from currency_code:"USD" units:65 nanos:500000000  to USD
+28.296 checkoutservice T22 info Convert currency from currency_code:"USD" units:65 nanos:500000000  to USD successfully
+28.302 checkoutservice T22 info Start convert currency from currency_code:"USD" units:124  to USD
+28.401 checkoutservice T22 info Convert currency from currency_code:"USD" units:124  to USD successfully
+28.407 checkoutservice T22 info Start convert currency from currency_code:"USD" units:12 nanos:490000000  to USD
+28.504 checkoutservice T22 info Convert currency from currency_code:"USD" units:12 nanos:490000000  to USD successfully
+28.505 checkoutservice T22 info Query cost of products [product_id:"0PUK6V6EV0" quantity:8  product_id:"1YMWWN1N4O" quantity:2  product_id:"66VCHSJNUP" quantity:10 ] succefully
+28.505 checkoutservice T22 info Quote shipping with items [product_id:"0PUK6V6EV0" quantity:8  product_id:"1YMWWN1N4O" quantity:2  product_id:"66VCHSJNUP" quantity:10 ]
+28.515 checkoutservice T22 info Get shipping cost currency_code:"USD" units:263
+28.515 checkoutservice T22 info Start convert currency from currency_code:"USD" units:263  to USD
+28.599 checkoutservice T22 info Convert currency from currency_code:"USD" units:263  to USD successfully
+28.599 checkoutservice T22 info Prepare order of user 6dca47d7-27fb-4a19-8737-3236141d201a successfully
+28.599 checkoutservice T22 info Start charge card
+28.609 checkoutservice T22 error Could not charge the card: charge card error.

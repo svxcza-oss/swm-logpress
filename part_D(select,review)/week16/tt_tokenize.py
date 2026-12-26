@@ -13,8 +13,8 @@ import argparse, csv, hashlib, json, shutil
 from pathlib import Path
 
 # ================== config ==================
-PREP = Path("/Users/mac/Downloads/tt_out")       # tt_prepare 산출물 (case 폴더들)
-OUT  = Path("/Users/mac/tt_deploy")    # deploy 출력 루트 (case별 폴더)
+PREP = Path("/Users/mac/Downloads/nezha_prep")      # tt_prepare 산출물 (case 폴더들)
+OUT  = Path("/Users/mac/nezha_deploy")    # deploy 출력 루트 (case별 폴더)
 LIMIT = 32_000
 MODEL = "Qwen/Qwen2.5-7B-Instruct"
 # ============================================
