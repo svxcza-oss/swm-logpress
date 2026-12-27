@@ -80,6 +80,7 @@ chunks32k/03_labels/<서비스>/chunk_000.proxy.csv ← 32K 각 조각 정답 �
 | 2023-01-29 | ts-price-service | exception | 11:36:06 | 원인이 INFO 사라짐형 — 보존할 줄 없음 |
 | 2023-01-30 | (전체) | metric | - | 전부 cpu·network 고장 → 로그-원인 0 |
 
+- 케스케이드(cascade): 연쇄, 도미노(원인이 한줄로 찍히지 않고, 연쇄로 번져 사라지는 케이스)
 ---
 
 ## 정제 규칙
