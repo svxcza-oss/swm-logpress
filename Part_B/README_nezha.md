@@ -32,11 +32,11 @@ chunks32k/03_labels/<서비스>/chunk_000.proxy.csv ← 32K 각 조각 정답 �
 ### OnlineBoutique (2022-08-22 · 23)
 | 주입 서비스 | 타입 | 시각 UTC | Trace | 라인 | 토큰 | 32K 청크 | 후보 |
 |---|---|---|---:|---:|---:|---:|---:|
-| frontend | return | 04:02:07 | 1,509 | 7,289 | 121,480 | 4 | 711 |
+| frontend | return | 04:02:07 | 1,509 | 7,289 | 121,480 | 4 | 503 |
 | frontend | exception | 04:18:35 | 1,567 | 8,100 | 134,331 | 5 | 38 |
 | checkoutservice | exception | 05:01:13 | 58 | 1,378 | 67,135 | 3 | 46 |
 | checkoutservice | return | 05:09:50 | 61 | 1,482 | 68,203 | 3 | 25 |
-| frontend | return | 12:10:21 | 1,497 | 7,231 | 120,613 | 4 | 698 |
+| frontend | return | 12:10:21 | 1,497 | 7,231 | 120,613 | 4 | 489 |
 | frontend | exception | 12:27:23 | 1,483 | 7,671 | 126,737 | 4 | 33 |
 | checkoutservice | exception | 13:02:09 | 52 | 1,218 | 57,736 | 2 | 36 |
 | checkoutservice | return | 13:10:36 | 48 | 1,150 | 55,238 | 2 | 32 |

@@ -5,11 +5,11 @@
 
 | case | 데이터셋 | 서비스 | 타입 | 후보 | Trace | 라인 | 토큰 | 32K |
 |---|---|---|---|---|---|---|---|---|
-| 2022-08-22_040207_frontend_return | OnlineBoutique | frontend | return | 711 | 1509 | 7289 | 121480 | 4 |
+| 2022-08-22_040207_frontend_return | OnlineBoutique | frontend | return | 503 | 1509 | 7289 | 121480 | 4 |
 | 2022-08-22_041835_frontend_exception | OnlineBoutique | frontend | exception | 38 | 1567 | 8100 | 134331 | 5 |
 | 2022-08-22_050113_checkoutservice_exception | OnlineBoutique | checkoutservice | exception | 46 | 58 | 1378 | 67135 | 3 |
 | 2022-08-22_050950_checkoutservice_return | OnlineBoutique | checkoutservice | return | 25 | 61 | 1482 | 68203 | 3 |
-| 2022-08-23_121021_frontend_return | OnlineBoutique | frontend | return | 698 | 1497 | 7231 | 120613 | 4 |
+| 2022-08-23_121021_frontend_return | OnlineBoutique | frontend | return | 489 | 1497 | 7231 | 120613 | 4 |
 | 2022-08-23_122723_frontend_exception | OnlineBoutique | frontend | exception | 33 | 1483 | 7671 | 126737 | 4 |
 | 2022-08-23_130209_checkoutservice_exception | OnlineBoutique | checkoutservice | exception | 36 | 52 | 1218 | 57736 | 2 |
 | 2022-08-23_131036_checkoutservice_return | OnlineBoutique | checkoutservice | return | 32 | 48 | 1150 | 55238 | 2 |
